@@ -1,0 +1,37 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-13 12:54:59.079184",
+  "name": "Send to City Survey",
+  "workflow_action_name": "Send to City Survey"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-14 14:59:47.698179",
+  "name": "Hold",
+  "workflow_action_name": "Hold"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-13 12:55:13.728034",
+  "name": "Send to Town planning",
+  "workflow_action_name": "Send to Town planning"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-02-06 15:13:37.399048",
+  "name": "Send For Valuation",
+  "workflow_action_name": "Send For Valuation"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-13 12:54:44.015544",
+  "name": "Send to Survey Agency",
+  "workflow_action_name": "Send to Survey Agency"
+ }
+]

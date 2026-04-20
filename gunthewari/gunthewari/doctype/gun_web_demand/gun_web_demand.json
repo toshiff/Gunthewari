@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "autoname": "GUND-.######",
+ "creation": "2026-02-09 17:14:38.329337",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "property_id",
+  "status",
+  "db_app_id",
+  "column_break_ljiq",
+  "demand_date",
+  "payment_status",
+  "column_break_blnt",
+  "due_date",
+  "column_break_eqjn",
+  "demand_amount",
+  "column_break_ljyo",
+  "payment_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "PROPERTY_ID"
+  },
+  {
+   "fieldname": "demand_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "DEMAND_DATE"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "DUE_DATE"
+  },
+  {
+   "default": "0",
+   "fieldname": "status",
+   "fieldtype": "Check",
+   "label": "STATUS"
+  },
+  {
+   "default": "0",
+   "fieldname": "payment_status",
+   "fieldtype": "Check",
+   "label": "PAYMENT_STATUS"
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "PAYMENT_DATE"
+  },
+  {
+   "fieldname": "column_break_ljiq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_blnt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_eqjn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "demand_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "DEMAND_AMOUNT"
+  },
+  {
+   "fieldname": "column_break_ljyo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "db_app_id",
+   "fieldtype": "Int",
+   "label": "DB APP ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-15 14:52:23.175911",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "GUN Web Demand",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

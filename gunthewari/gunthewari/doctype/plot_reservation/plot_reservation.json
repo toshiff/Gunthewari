@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "creation": "2026-01-21 17:26:08.806635",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_filters_section",
+  "company",
+  "column_break_rmva",
+  "layout",
+  "column_break_ebpk",
+  "plot_id",
+  "column_break_jqnj",
+  "plot_number",
+  "section_break_qwzq",
+  "get_plots",
+  "column_break_xass",
+  "column_break_cddy",
+  "column_break_eqxy",
+  "column_break_hylv",
+  "is_rejected",
+  "section_break_vlpq",
+  "plot_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_filters_section",
+   "fieldtype": "Section Break",
+   "label": "Search Filters"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Organization",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rmva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ebpk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jqnj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "You can search multiple plot ids",
+   "fieldname": "plot_id",
+   "fieldtype": "Table MultiSelect",
+   "label": "Plot Id",
+   "options": "GUN CT Plot"
+  },
+  {
+   "fieldname": "section_break_qwzq",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "get_plots",
+   "fieldtype": "Button",
+   "label": "Get Details"
+  },
+  {
+   "fieldname": "plot_details",
+   "fieldtype": "Table",
+   "label": "Plot Details",
+   "options": "GUN Plot CT"
+  },
+  {
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "label": "Layout",
+   "options": "Layout"
+  },
+  {
+   "description": "Search Single Plot Number",
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "label": "Plot Number"
+  },
+  {
+   "fieldname": "column_break_xass",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cddy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hylv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_rejected",
+   "fieldtype": "Check",
+   "label": "Is Rejected"
+  },
+  {
+   "fieldname": "section_break_vlpq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_eqxy",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-06 16:19:17.257931",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Reservation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

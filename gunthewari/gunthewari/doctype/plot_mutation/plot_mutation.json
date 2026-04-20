@@ -1,0 +1,159 @@
+{
+ "actions": [],
+ "autoname": "PM-.#######",
+ "creation": "2026-02-16 16:39:37.183748",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "plot_id_section",
+  "company",
+  "column_break_utds",
+  "plot_id",
+  "column_break_fksq",
+  "plot_number",
+  "column_break_emzm",
+  "plot_area",
+  "section_break_xgjw",
+  "demand_particulars",
+  "section_break_jqep",
+  "transfer_owner",
+  "section_break_iake",
+  "remarks_by_approvers",
+  "approval_attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_utds",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Plot ID",
+   "options": "Plot",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_jqep",
+   "fieldtype": "Section Break",
+   "label": "New Owner Details"
+  },
+  {
+   "fieldname": "transfer_owner",
+   "fieldtype": "Table",
+   "label": "Transferred Owner",
+   "options": "Plot Owner CT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "plot_id_section",
+   "fieldtype": "Section Break",
+   "label": "Plot ID"
+  },
+  {
+   "fieldname": "section_break_iake",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "depends_on": "eval:!(doc.__islocal)",
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approval_attachment",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "label": "Approval Attachment",
+   "options": "Approval Workflow History"
+  },
+  {
+   "fieldname": "column_break_fksq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.plot_number",
+   "fetch_if_empty": 1,
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Plot Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_emzm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.plot_area",
+   "fetch_if_empty": 1,
+   "fieldname": "plot_area",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Plot Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_xgjw",
+   "fieldtype": "Section Break",
+   "label": "Particulars"
+  },
+  {
+   "fieldname": "demand_particulars",
+   "fieldtype": "Table",
+   "label": "Demand Particulars",
+   "options": "Aggrigate Particulars CT",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-11 11:34:10.270575",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Mutation",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "print": 1,
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

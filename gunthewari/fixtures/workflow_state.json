@@ -1,0 +1,119 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-14 15:07:53.188630",
+  "name": "On Hold By GM",
+  "style": "",
+  "workflow_state_name": "On Hold By GM"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-13 12:56:44.080510",
+  "name": "Sent to City Survey",
+  "style": "",
+  "workflow_state_name": "Sent to City Survey"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-13 12:56:53.641378",
+  "name": "Sent to Town Planning",
+  "style": "",
+  "workflow_state_name": "Sent to Town Planning"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-14 14:59:31.274692",
+  "name": "On Hold",
+  "style": "",
+  "workflow_state_name": "On Hold"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-14 15:07:44.083696",
+  "name": "On Hold By EE",
+  "style": "",
+  "workflow_state_name": "On Hold By EE"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-13 13:01:52.835531",
+  "name": "Forwarded By CEA",
+  "style": "",
+  "workflow_state_name": "Forwarded By CEA"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-13 12:15:18.139137",
+  "name": "Approved By General Manager",
+  "style": "",
+  "workflow_state_name": "Approved By General Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-06 15:14:22.127151",
+  "name": "Sent For Valuation",
+  "style": "",
+  "workflow_state_name": "Sent For Valuation"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-04 12:43:04.333863",
+  "name": "Forwarded to EE",
+  "style": "",
+  "workflow_state_name": "Forwarded to EE"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-13 12:56:27.961077",
+  "name": "Sent to Survey Agency",
+  "style": "",
+  "workflow_state_name": "Sent to Survey Agency"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-13 12:22:33.019430",
+  "name": "Returned By EE",
+  "style": "",
+  "workflow_state_name": "Returned By EE"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-14 09:57:00.783170",
+  "name": "Forwarded to Executive Engineer",
+  "style": "",
+  "workflow_state_name": "Forwarded to Executive Engineer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-14 15:09:20.075697",
+  "name": "On Hold By Honorable Chairman",
+  "style": "",
+  "workflow_state_name": "On Hold By Honorable Chairman"
+ }
+]

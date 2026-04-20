@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-02-14 13:07:48.596950",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-14 13:07:48.596950",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "gun-layout-reserve",
+ "owner": "Administrator",
+ "page_name": "gun-layout-reserve",
+ "roles": [
+  {
+   "role": "GUN CEA"
+  },
+  {
+   "role": "Gunthewari Admin"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Layout Reservation"
+}

@@ -1,0 +1,423 @@
+<style>
+	@page {
+		size: legal;
+		margin: 0.5in;
+	}
+	/* FONT */
+	@font-face {
+		font-family: "NotoSansDev";
+		src: url("/assets/fonts/NotoSansDevanagari-Regular.ttf") format("truetype");
+		font-display: swap;
+	}
+
+	/* BASE STYLING */
+	body {
+		font-family: "NotoSansDev", "Mangal", "Nirmala UI", Arial, sans-serif;
+		font-size: 14px;
+		line-height: 1.35;
+		color: #000;
+		margin: 0;
+		padding: 0;
+		width: 100%;
+	}
+	.print-format {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        color: #000;
+		width: 100%;
+		margin: 0 auto;
+		box-sizing: border-box;
+    }
+
+
+	/* HEADER */
+	.header {
+		width: 100%;
+		display: table;
+		table-layout: fixed;
+		padding-bottom: 6px;
+		border-bottom: 1px solid #000;
+	}
+
+	.header-left {
+		display: table-cell;
+		width: 15%;
+		vertical-align: middle;
+	}
+
+	.header-center {
+		display: table-cell;
+		width: 70%;
+		text-align: center;
+		vertical-align: middle;
+	}
+
+	.header-right {
+		display: table-cell;
+		width: 15%;
+		vertical-align: middle;
+	}
+
+	.title-main {
+		font-size: 28px;
+		font-weight: bold;
+	}
+
+	.sub-title {
+		font-size: 18px;
+	}
+
+	/* WATERMARK */
+	.draft-watermark {
+		position: fixed;
+		top: 50%;
+		left: 50%;
+		width: 420px;
+		transform: translate(-50%, -50%);
+		opacity: 0.12;
+		z-index: 0;
+		pointer-events: none;
+	}
+
+	/* SECTION TITLES */
+	.permit-title {
+	    font-size: 18px;
+	    font-weight: bold;
+	    margin: 6px 0;
+	    line-height: 1.5;
+	}
+
+	.subject {
+		font-weight: bold;
+		margin-top: 14px;
+	}
+
+	.title {
+		font-weight: bold;
+	}
+
+	/* APPLICANT TABLE */
+	.applicant-details {
+	    margin: 18px 0;
+	}
+
+	.applicant-table {
+		width: 100%;
+		border-collapse: collapse;
+		border: 1px solid #000;
+	}
+
+	.applicant-table td {
+		padding: 6px 8px;
+		border: 1px solid #000;
+		font-size: 18px;
+	}
+	.applicant-table td:first-child {
+		width: 30%;
+		font-weight: bold;
+		background: #f5f5f5;
+	}
+
+	/* TEXT */
+	p {
+		margin: 3px 0;
+	}
+	/* ol {
+		padding-left: 20px;
+	} */
+
+	li {
+		margin-bottom: 2px;
+		line-height: 1.3;
+	}
+
+	/* SIGNATURE */
+	.signature-section {
+		margin-top: 80px;
+	    padding-bottom: 20px;
+	    display: flex;
+	    justify-content: space-between;
+	    padding-top: 40px;
+	}
+	.signature-left {
+	    float: left;
+	    width: 50%;
+	    font-size: 16px;
+	    line-height: 1.5;
+	}
+	.signature-right {
+		float: right;
+		width: 50%;
+		font-weight: bold;
+	}
+
+	/* UTILITIES */
+	strong {
+		font-weight: 600;
+	}
+
+	.page-break {
+		page-break-after: always;
+	}
+	.document-meta {
+		display: flex;
+		justify-content: space-between;
+		margin: 12px 0;
+		font-size: 18px;
+		line-height: 1.5;
+	}
+
+	.meta-left {
+		width: 50%;
+	}
+
+	.meta-right {
+		width: 50%;
+		text-align: right;
+	}
+
+	.meta-item {
+		font-weight: bold;
+	}
+
+	/* MEMO HEADING */
+	.memo-heading {
+	    text-align: center;
+	    padding: 10px 0;
+	}
+
+	.memo-title {
+		font-size: 24px;
+		font-weight: bold;
+		letter-spacing: 1px;
+	}
+
+	.memo-subtitle {
+		font-size: 16px;
+		margin-top: 4px;
+		line-height: 1.4;
+	}
+
+	/* QR CODE SECTION */
+	.qr-code-section {
+		margin-top: 10px;
+	}
+
+	.dgc-table {
+		width: 100%;
+		border-collapse: collapse;
+	}
+
+	.dgc-table td {
+		border: 1px solid #000;
+		padding: 5px;
+		font-size: 10px;
+	}
+
+	.dg-label {
+		width: 25%;
+		font-weight: bold;
+	}
+
+	.dg-value {
+		width: 75%;
+	}
+
+	.subject-section {
+		display: flex;
+		margin: 15px 0;
+		font-size: 18px;
+	}
+
+	.subject-label {
+		font-weight: bold;
+		margin-right: 6px;
+		white-space: nowrap;
+	}
+
+	.subject-label::after {
+		content: ":";
+		margin-left: 3px;
+	}
+
+	.subject-content {
+		line-height: 1.5;
+		text-align: justify;
+		font-weight: bold;
+	}
+	.rejection-reasons{
+		margin: 20px 0; 
+		font-size: 18px; 
+		line-height: 1.5;
+	}
+	.directive{
+		font-size: 18px; 
+		line-height: 1.5;
+		border-top: 2px solid black; 
+		padding-top: 20px;
+	}
+</style>
+
+<!-- {% set doc = doc or data or demand_generation or demand_note or {} %} {% set lang = lang or 'mr' %} -->
+<body>
+	<img class="draft-watermark" src="/assets/gunthewari/images/nitwatermark.svg" />
+	<div class="print-format">
+		<div>
+			<!-- HEADER -->
+			<div class="header">
+				<div class="header-left">
+					<img src="/assets/gunthewari/images/nitblacklogo.png" style="width: 120px" />
+				</div>
+
+				<div class="header-center">
+					<div class="title-main">Nagpur Improvement Trust</div>
+					<div class="sub-title">
+						(Regularization of Unauthorised Construction/Plot/Layout)
+					</div>
+				</div>
+				<div class="header-right"></div>
+			</div>
+
+			<div class="memo-heading">
+				<div class="memo-title">Memo</div>
+				<div class="memo-subtitle">
+					(Gunthewari Section West/North-East/South)
+					<br />
+					1900 Layouts
+				</div>
+			</div>
+
+			<div class="permit-title">
+				Rejection of application for Regularisation of the House/Plot/Layout/Unauthorised
+				construction under Maharashtra Gunthewari Developments (Regulation, Upgradation and
+				Control) Act, 2001 and NIT Board Resolution No. 15, dated 27.1.2001 and B.R.
+				No.10/977 dt. 28.5.2001, B.R. No. 8/1003 dt. 2.4.2003, B.R. No.1/1099 dt. 30.8.2011
+			</div>
+
+			<div class="document-meta">
+				<div class="meta-left">
+					<div class="meta-item">No. EE / _________________</div>
+					<div class="meta-item">Case No. {{ plot.name or " " }}</div>
+				</div>
+
+				<div class="meta-right">
+					<div class="meta-item">Layout No.: {{ layout.layout_number or " " }}</div>
+					<div class="meta-item">
+						Dated: _________________
+					</div>
+				</div>
+			</div>
+
+			<div class="subject-section">
+				<div class="subject-label">Subject</div>
+				<div class="subject-content">
+					Application for regularisation of Plot No. {{ plot.plot_number or " " }} and
+					construction thereon Khasra No. {% for row in layout.khasra %} {{
+					row.khasra_number or "" }}{% if not loop.last %}/{% endif %} {% endfor %} of
+					Mouza {{ layout.mouza_name or " " }} in the layout of {{
+					layout.layout_name_in_eng or " " }}
+				</div>
+			</div>
+
+			<!-- APPLICANT DETAILS -->
+			<div class="applicant-details">
+				<table class="applicant-table">
+					<tr>
+						<td>Name of Individual:</td>
+						<td>
+							{{ plot.owner_details[0].owner_name if plot.owner_details else " " }}
+						</td>
+					</tr>
+					<tr>
+						<td>Address:</td>
+						<td>{{ plot.owner_details[0].address if plot.owner_details else " " }}</td>
+					</tr>
+				</table>
+			</div>
+
+			<div class="rejection-reasons">
+				<p>
+					With reference to your application No {{ plot.applicant_id or " " }} Dated {{
+					application_date or " " }} ... It is to inform you that the application and
+					plans submitted by you are <strong>REJECTED</strong> owing to the reasons given
+					below:
+				</p>
+				<ol>
+					<li>Ownership document is not clear/not submitted.</li>
+					<li>{{ reason }}</li>
+					<li>Plot area available at site is not buildable.</li>
+					<li>Plot is affected by Nallah Land Khasara boundary.</li>
+					<li>
+						Legal Dispute is pending in the Court of Laws in respect of the plot/Land.
+					</li>
+					<li>
+						The case does not fit in the provisions and scope of the Maharashtra
+						Gunthewari Development Regulation, upgradation and control Act, 2001.
+					</li>
+					<li>
+						Non Payment of Development Charges vide ... Please ignore this letter if
+						Development Charges are paid and submit a copy of Paid Receipt immediately.
+					</li>
+					<li>
+						Akhiv Patrika has not been submitted by you in the name of legal heirs
+						within the stipulated period of time after reminders from N.I.T.
+					</li>
+					<li>Land of Layout under Acquisition of NIT.</li>
+					<li></li>
+				</ol>
+			</div>
+			<!-- Directive -->
+			<div class="directive">
+				<p>
+					In view of the above you are hereby directed to remove the unauthorised
+					construction carried out by you within a period of 30 days or else legal action
+					will be taken against you as per the provisions of NIT Act and the M.R.T.P. Act
+					and clause No. 7 of Gunthewari Act.
+				</p>
+				<p>
+					The initial amount Rs. {{ frappe.format_value(plot.initial_deposit_amount,
+					{"fieldtype": "Currency"}) }}/- deposited with the NIT will not be refunded and
+					no further correspondence in this case will be entertained.
+				</p>
+			</div>
+
+			<!--QR code-->
+			<!-- <div class="qr-code-section">
+				<table class="dgc-table">
+					<tr>
+						<td class="dg-label">QR Code</td>
+						<td class="dg-value">
+							<img
+								src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&data={{ frappe.utils.get_url() }}/plot/{{ plot.name }}"
+								style="width: 110px; height: 110px"
+							/>
+						</td>
+					</tr>
+
+					<tr>
+						<td class="dg-label">Memo</td>
+
+						<td class="dg-value">{{ plot.name }}</td>
+					</tr>
+				</table>
+			</div> -->
+
+			<!-- Signature -->
+			<div class="signature-section">
+				<div class="signature-left">
+					<div>No. EE/ __________________</div>
+					<div>
+						1)Divisional Officer (West/North/East/South), Nagpur. Improvement Trust,
+						Nagpur for information and necessary action.
+					</div>
+				</div>
+
+				<div class="signature-right">
+					<div style="text-align: center; font-size: 22px">Executive Engineer</div>
+					<div style="font-size: 24px; text-align: center">Nagpur Improvement Trust</div>
+					<div style="text-align: center">Dated: ___/___/___</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>

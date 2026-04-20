@@ -1,0 +1,55 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-30 10:14:13.154816",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "conditions",
+  "conditions_in_mar",
+  "column_break_rnuj",
+  "conditions_in_eng"
+ ],
+ "fields": [
+  {
+   "fieldname": "conditions",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Conditions",
+   "options": "Demand Conditions"
+  },
+  {
+   "fieldname": "column_break_rnuj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "conditions.conditions_in_mar",
+   "fieldname": "conditions_in_mar",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Conditions"
+  },
+  {
+   "fetch_from": "conditions.conditions_in_eng",
+   "fieldname": "conditions_in_eng",
+   "fieldtype": "Small Text",
+   "label": "Conditions in English"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-30 17:53:48.135645",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Demand Condition CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

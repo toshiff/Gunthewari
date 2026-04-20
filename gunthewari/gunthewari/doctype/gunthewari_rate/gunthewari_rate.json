@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "autoname": "BR-.####",
+ "creation": "2026-01-29 02:37:26.689979",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_qpyb",
+  "enabled",
+  "section_break_rajv",
+  "basic_rate",
+  "column_break_xctz",
+  "basic_rate_in_mar"
+ ],
+ "fields": [
+  {
+   "fieldname": "basic_rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Basic Rate (Eng)",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "column_break_xctz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "basic_rate_in_mar",
+   "fieldtype": "Data",
+   "label": "Basic Rate (Mar)"
+  },
+  {
+   "fieldname": "section_break_qpyb",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "section_break_rajv",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-10 14:55:09.695207",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Gunthewari Rate",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN Chairman",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "basic_rate"
+}

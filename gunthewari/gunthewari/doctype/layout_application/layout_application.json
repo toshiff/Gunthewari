@@ -1,0 +1,531 @@
+{
+ "actions": [],
+ "autoname": "LA-.########",
+ "creation": "2026-01-12 17:50:44.708755",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "layout_details_tab",
+  "layout_section",
+  "layout",
+  "enabled",
+  "column_break_qyif",
+  "vanila_layout_plan",
+  "view_vanila_layout_plan",
+  "layout_name",
+  "section_break_doof",
+  "company",
+  "layout_area",
+  "column_break_aayb",
+  "division",
+  "division_name",
+  "layout_depth",
+  "column_break_kwrm",
+  "mouza",
+  "mouza_name",
+  "column_break_suhu",
+  "khasra",
+  "remarks_section",
+  "remarks",
+  "remarks_by_approvers",
+  "plot_details_tab",
+  "plot_detail_section",
+  "nbsp_column",
+  "get_details",
+  "column_break_onjm",
+  "column_break_oosr",
+  "column_break_imol",
+  "total_number_of_plots",
+  "plot_details_section",
+  "plot_details",
+  "layout_plan_documents_tab",
+  "section_break_lrvd",
+  "note_sheet",
+  "column_break_pyyv",
+  "view_note_sheet",
+  "column_break_bcza",
+  "valuation_ownership_verification_section",
+  "valuation_document",
+  "column_break_ugxv",
+  "view_valuation_document",
+  "column_break_wnqa",
+  "survey_agency_section",
+  "layout_plan",
+  "column_break_zzju",
+  "view_layout_plan",
+  "column_break_exlo",
+  "download_layout_plan",
+  "city_survey_section",
+  "measurement_sheet",
+  "column_break_rpao",
+  "view_measurement_sheet",
+  "column_break_azhs",
+  "download_measurement_sheet",
+  "town_planning_section",
+  "layout_demarkation",
+  "column_break_anwu",
+  "view_layout_demarkation",
+  "column_break_cdcm",
+  "download_layout_demarkation",
+  "section_break_qbpn",
+  "layout_matched",
+  "column_break_zucs",
+  "column_break_emkk",
+  "workflow_track_history_tab",
+  "workflow_track_history_section",
+  "approval_attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Organization",
+   "options": "Company",
+   "read_only_depends_on": "eval:!doc.__islocal",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "layout.mouza",
+   "fetch_if_empty": 1,
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Mouza",
+   "options": "Mouza",
+   "read_only": 1
+  },
+  {
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Layout",
+   "options": "Layout",
+   "read_only_depends_on": "eval:!doc.__islocal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_doof",
+   "fieldtype": "Section Break",
+   "label": "Add Details"
+  },
+  {
+   "fieldname": "column_break_aayb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Division",
+   "options": "Division",
+   "read_only_depends_on": "eval:!doc.__islocal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_kwrm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_suhu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "khasra",
+   "fieldtype": "Table MultiSelect",
+   "label": "Khasra",
+   "options": "Khasra Number Table",
+   "read_only_depends_on": "eval:!doc.__islocal",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval: (doc.__islocal) || doc.workflow_state == \"Returned\"",
+   "fieldname": "get_details",
+   "fieldtype": "Button",
+   "label": "Get Details"
+  },
+  {
+   "fieldname": "plot_details",
+   "fieldtype": "Table",
+   "label": "Plot Details",
+   "options": "GUN CT Plot Layout"
+  },
+  {
+   "fieldname": "layout_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Layout Details"
+  },
+  {
+   "fieldname": "layout_section",
+   "fieldtype": "Section Break",
+   "label": "Layout"
+  },
+  {
+   "fieldname": "plot_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "plot_details_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "workflow_track_history_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Workflow Track History"
+  },
+  {
+   "fieldname": "workflow_track_history_section",
+   "fieldtype": "Section Break",
+   "label": "Workflow Track History"
+  },
+  {
+   "fieldname": "approval_attachment",
+   "fieldtype": "Table",
+   "label": "Approval Attachment",
+   "options": "Approval Workflow History"
+  },
+  {
+   "depends_on": "eval:!doc.__islocal",
+   "fieldname": "layout_plan_documents_tab",
+   "fieldtype": "Tab Break",
+   "label": "Layout Documents"
+  },
+  {
+   "fieldname": "survey_agency_section",
+   "fieldtype": "Section Break",
+   "label": "Survey Agency"
+  },
+  {
+   "depends_on": "eval:(doc.workflow_state == \"Sent to Survey Agency\" || doc.layout_plan)",
+   "fieldname": "layout_plan",
+   "fieldtype": "Attach",
+   "label": "Layout Map",
+   "mandatory_depends_on": "eval:doc.workflow_state == \"Sent to Survey Agency\"",
+   "read_only_depends_on": "eval:doc.workflow_state != \"Sent to Survey Agency\""
+  },
+  {
+   "fieldname": "city_survey_section",
+   "fieldtype": "Section Break",
+   "label": "City Survey"
+  },
+  {
+   "depends_on": "eval:(doc.workflow_state == \"Sent to City Survey\" || doc.measurement_sheet)",
+   "fieldname": "measurement_sheet",
+   "fieldtype": "Attach",
+   "label": "Measurement Sheet",
+   "mandatory_depends_on": "eval:doc.workflow_state == \"Sent to City Survey\"",
+   "read_only_depends_on": "eval:doc.workflow_state != \"Sent to City Survey\""
+  },
+  {
+   "fieldname": "town_planning_section",
+   "fieldtype": "Section Break",
+   "label": "Town Planning"
+  },
+  {
+   "depends_on": "eval:(doc.workflow_state == \"Sent to Town Planning\" && doc.note_sheet) || doc.layout_demarkation",
+   "fieldname": "layout_demarkation",
+   "fieldtype": "Attach",
+   "label": "Layout Demarkation",
+   "mandatory_depends_on": "eval:doc.workflow_state == \"Sent to Town Planning\"",
+   "read_only_depends_on": "eval:doc.workflow_state != \"Sent to Town Planning\""
+  },
+  {
+   "fieldname": "column_break_qyif",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "layout.layout_name_in_eng",
+   "fieldname": "layout_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Layout Name"
+  },
+  {
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Applicant Remarks",
+   "read_only_depends_on": "eval:!doc.__islocal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_zzju",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  },
+  {
+   "depends_on": "eval:doc.layout_plan",
+   "fieldname": "view_layout_plan",
+   "fieldtype": "Button",
+   "label": "View Layout Map"
+  },
+  {
+   "fieldname": "column_break_exlo",
+   "fieldtype": "Column Break",
+   "hidden": 1,
+   "label": "&nbsp;"
+  },
+  {
+   "fieldname": "column_break_rpao",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  },
+  {
+   "depends_on": "eval:doc.measurement_sheet",
+   "fieldname": "view_measurement_sheet",
+   "fieldtype": "Button",
+   "label": "View Measurement Sheet"
+  },
+  {
+   "fieldname": "column_break_azhs",
+   "fieldtype": "Column Break",
+   "hidden": 1,
+   "label": "&nbsp;"
+  },
+  {
+   "fieldname": "column_break_anwu",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  },
+  {
+   "depends_on": "eval:doc.layout_demarkation",
+   "fieldname": "view_layout_demarkation",
+   "fieldtype": "Button",
+   "label": "View Layout Demarkation"
+  },
+  {
+   "fieldname": "column_break_cdcm",
+   "fieldtype": "Column Break",
+   "hidden": 1,
+   "label": "&nbsp;"
+  },
+  {
+   "fieldname": "download_layout_plan",
+   "fieldtype": "Button",
+   "hidden": 1,
+   "label": "Download Layout Plan"
+  },
+  {
+   "fieldname": "download_measurement_sheet",
+   "fieldtype": "Button",
+   "hidden": 1,
+   "label": "Download Measurement Sheet"
+  },
+  {
+   "fieldname": "download_layout_demarkation",
+   "fieldtype": "Button",
+   "hidden": 1,
+   "label": "Download Layout Demarkation"
+  },
+  {
+   "fetch_from": "division.division_name",
+   "fetch_if_empty": 1,
+   "fieldname": "division_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Division Name"
+  },
+  {
+   "fetch_from": "mouza.mouza_in_english",
+   "fetch_if_empty": 1,
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "label": "Mouza Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Approver Remarks"
+  },
+  {
+   "fieldname": "plot_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "column_break_onjm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oosr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_imol",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_number_of_plots",
+   "fieldtype": "Int",
+   "label": "Total Number of Plots",
+   "read_only": 1
+  },
+  {
+   "fieldname": "nbsp_column",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  },
+  {
+   "fieldname": "vanila_layout_plan",
+   "fieldtype": "Attach",
+   "label": "Layout Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "view_vanila_layout_plan",
+   "fieldtype": "Button",
+   "label": "View Layout Plan"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "section_break_lrvd",
+   "fieldtype": "Section Break",
+   "label": "Layout Note Sheet"
+  },
+  {
+   "fieldname": "note_sheet",
+   "fieldtype": "Attach",
+   "label": "Note Sheet",
+   "mandatory_depends_on": "eval:doc.workflow_state == \"Sent to Town Planning\"",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pyyv",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  },
+  {
+   "depends_on": "eval:doc.note_sheet",
+   "fieldname": "view_note_sheet",
+   "fieldtype": "Button",
+   "label": "View Note Sheet"
+  },
+  {
+   "fieldname": "column_break_bcza",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "valuation_ownership_verification_section",
+   "fieldtype": "Section Break",
+   "label": "Valuation - Ownership Verification"
+  },
+  {
+   "depends_on": "eval:(doc.workflow_state == \"Sent For Valuation\" || doc.valuation_document)",
+   "fieldname": "valuation_document",
+   "fieldtype": "Attach",
+   "label": "Ownership Verification Proof",
+   "mandatory_depends_on": "eval:doc.workflow_state == \"Sent For Valuation\"",
+   "read_only_depends_on": "eval:doc.workflow_state != \"Sent For Valuation\""
+  },
+  {
+   "fieldname": "column_break_ugxv",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  },
+  {
+   "depends_on": "eval:doc.valuation_document",
+   "fieldname": "view_valuation_document",
+   "fieldtype": "Button",
+   "label": "View Ownership Verification Document"
+  },
+  {
+   "fieldname": "column_break_wnqa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_area",
+   "fieldtype": "Float",
+   "label": "Layout Area"
+  },
+  {
+   "fieldname": "layout_depth",
+   "fieldtype": "Float",
+   "label": "Layout Depth"
+  },
+  {
+   "fieldname": "section_break_qbpn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:((doc.workflow_state == \"Sent to Town Planning\") || (doc.layout_matched == \"Yes\" || doc.layout_matched == \"No\"))",
+   "fieldname": "layout_matched",
+   "fieldtype": "Select",
+   "label": "Layout Matched",
+   "mandatory_depends_on": "eval:doc.workflow_state == \"Sent to Town Planning\"",
+   "options": "\nYes\nNo",
+   "read_only_depends_on": "eval:doc.workflow_state != \"Sent to Town Planning\""
+  },
+  {
+   "fieldname": "column_break_zucs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_emkk",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-25 13:35:04.877206",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Layout Application",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN Chairman",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "layout_name"
+}

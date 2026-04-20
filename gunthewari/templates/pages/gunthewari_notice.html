@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<title>नागपूर सुधार प्रयास</title>
+
+<style>
+.gunthewari-page {
+    background: #fff;
+}
+
+.gunthewari-page .container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    border: 2px solid #000;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: Mangal, serif;
+    font-size: 14px;
+}
+
+.gunthewari-page h2 {
+    text-align: center;
+    margin: 10px 0 20px;
+    font-weight: bold;
+}
+
+.gunthewari-page label {
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.gunthewari-page input,
+.gunthewari-page textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #000;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 2px 4px;
+    box-sizing: border-box;
+}
+
+.gunthewari-page input {
+    height: 22px;
+}
+
+.gunthewari-page textarea {
+    resize: none;
+    height: 40px;
+}
+
+/* ===============================
+   TABLE
+   =============================== */
+.gunthewari-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    table-layout: fixed;
+}
+
+.gunthewari-page table,
+.gunthewari-page th,
+.gunthewari-page td {
+    border: 1px solid #000;
+}
+
+.gunthewari-page th,
+.gunthewari-page td {
+    padding: 6px;
+    vertical-align: middle;
+}
+
+.gunthewari-page th {
+    text-align: center;
+    font-weight: bold;
+}
+
+.gunthewari-page th:nth-child(1),
+.gunthewari-page td:nth-child(1) {
+    width: 70px;
+    text-align: center;
+}
+
+.gunthewari-page th:nth-child(2),
+.gunthewari-page td:nth-child(2) {
+    width: 60%;
+}
+
+/* REMOVE underline inside table */
+.gunthewari-page table input,
+.gunthewari-page table textarea {
+    border-bottom: none !important;
+    outline: none;
+}
+
+
+.gunthewari-page .btn {
+    margin-top: 25px;
+    padding: 10px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(180deg, #ff9800 0%, #f57c00 100%);
+    border: 1px solid #e65100;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,.25);
+    transition: all .2s ease;
+}
+
+.gunthewari-page .btn:hover {
+    background: linear-gradient(180deg, #ffa726 0%, #ef6c00 100%);
+    transform: translateY(-1px);
+}
+
+@media print {
+    .gunthewari-page .btn,
+    .delete-row-btn {
+        display: none !important;
+    }
+}
+
+.inline-blank {
+    display: inline-block;
+    border-bottom: 1px solid #000;
+    height: 16px;
+    vertical-align: baseline;
+}
+
+.date-blank {
+    min-width: 120px;
+}
+
+.land-blank {
+    min-width: 260px;
+}
+
+.gov-underline {
+    border: none !important;
+    border-bottom: 1px solid #000 !important;
+    outline: none !important;
+    background: transparent !important;
+    font-size: 14px;
+    width: 120px;
+    padding: 0 4px;
+    margin: 0 4px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* wider underline */
+.gov-underline.wide {
+    width: 150px;
+}
+.gov-underline.extreme-wide {
+    width: 360px;
+}
+/* remove browser default styles */
+.gov-underline:focus {
+    box-shadow: none !important;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="gunthewari-page">
+<div class="container">
+<div style="text-align:left; font-weight:bold;">
+    नोटशीट क्र.: <span id="notice_docname"></span>
+</div>
+
+<h2>नागपूर सुधार प्रयास</h2>
+
+<label>विषय :-</label>
+<input id="subject">
+
+<label>संदर्भ :-</label>
+<textarea id="reference"></textarea>
+
+<hr style="margin:20px 0; border-top:1px solid #000;">
+
+<div style="line-height:1.7; text-align:justify;">
+
+<p>
+सदर अभियानामध्ये नियमितीकरणाबाबत अहवाल खालीलप्रमाणे सादर करण्यात येत आहे.
+सदर बाबींची माहिती खालीलप्रमाणे आहे.
+</p>
+
+<ul style="margin-left:20px; padding-left:0;">
+    <li>
+        नागपूर सुधार प्रन्यासाने महाराष्ट्र शासन नगर विकास विभाग शासन आदेश क्र. गुंठेव – २०२२/प्र.
+        क्र. ८८/२०२२/नवि–३०, दि. १८/१०/२०२२ अंतर्गत अनधिकृत अभियानांतील भूखंडांचे 
+        नियमितीकरण करण्याकरिता ऑनलाईन अर्ज मागविण्यात आलेले आहेत. त्यानुसार खसरा क्र.
+        {{ khasra or " " }}, मौजा – {{ mouza or " " }}, सावन को.ऑप. हाऊ. सोसायटी अंतर्गत माणगाव परिसरातून 
+        एकूण २०३ अर्ज प्राप्त आहेत. (सी/७९ ते २८८)
+    </li>
+    <li>
+        उपरोक्त अभियानातील प्राप्त भूखंडधारकांकडून प्राप्त दस्तावेजांच्या आधारे नागपूर सुधार प्रन्यासाने
+         नियुक्त केलेल्या सर्व एजन्सीकडून सर्वेक्षण करून घेतलेल्या नकाशाची नगर भूमापन विभागाकडून 
+         मोजणी करून घेण्यात आली आहे. नगर भूमापन विभागाकडून मोजणीचा दि. ०२/०८/२०२४ 
+         चा “क” प्रत प्राप्त असून संलग्न करण्यात आलेली आहे. (सी/७९)
+    </li>
+    <li>
+        या अभियानाची सर्वेक्षण व मोजणी प्रतीनुसार सदर नकाशा मंजूर विकास आराखडा योजना २००१ 
+        नुसार रेखांकन उपसंचालक नगररचना, नागपूर यांचेकडून करण्यात आलेले असून सदर नकाशा 
+        धारकांच्या विनंती बाबत जोडलेला आहे. (सी/७५)
+    </li>
+    <li>
+        मौजा – {{ mouza or " " }}, खसरा क्र. {{ khasra or " " }} अंतर्गत
+        प्राप्त अर्जांच्या आधारे सदर जागेची तपासणी करण्यात आलेली आहे.
+    </li>
+    <li>
+        उपसंचालक नगररचना, नागपूर विभाग यांचे N-8,2.0 वरील अहवालानुसार 
+        जागेचा उपयोग “ना विकास क्षेत्र” आहे.
+    </li>
+    <li>
+        एन/२२ वरील अहवालानुसार सदर जागेबाबत मूल्यांकन विभाग, ना.सु.प्र.
+        यांच्या अहवालानुसार सदर अभियानाची जागा ना.सु.प्र. द्वारे संपादनाधीन नाही.
+    </li>
+    <li>
+        तसेच सदर जागेचा ना.ज.क्र.धा. द्वारे ताबा शासनाला प्राप्त झाल्याची नोंद नाही.
+    </li>
+    <li>
+        अर्जदाराने सादर केलेल्या दस्तावेजांच्या आधारे प्राप्त संगणकीय ७/१२ सोबत 
+        संलग्न असून ७/१२ नुसार खसरा क्र. {{ khasra or " " }}, मौजा – {{ mouza or " " }} करीता सावन
+        गृहनिर्माण सहकारी संस्था मर्या., नागपूर तर्फे सचिव सुरेशचंद्र लक्ष्मीकांत 
+        दुबे यांचे नाव नोंद असून आराजी २.४७ हे.आर. नमूद आहे. सर्व 
+        एजन्सी तर्फे प्राप्त अभियान नकाशा अनुसार अभियानाची आराजी 
+        २.२३ हे.आर. दर्शविलेली आहे.
+    </li>
+    <li>
+        सदर सर्व एजन्सीहून व नगर भूमापन विभागाकडून प्राप्त अभियान 
+        नकाशानुसार या अभियानात एकूण {{ total_plots or "0" }} भूखंड आहेत.
+    </li>
+</ul>
+
+<p style="text-align: center; font-weight: bold;">
+    <b>●</b>
+    अभियान नकाशा प्रमाणे अभियानाचा तपशील तक्ता खालीलप्रमाणे आहे.
+</p>
+
+</div>
+
+<hr style="margin:20px 0; border-top:1px solid #000;">
+
+<table id="notice_table">
+<thead>
+<tr>
+    <th>अनु. क्र.</th>
+    <th>तपशील</th>
+    <th>माहिती</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>१</td><td>अभियान नकाशानुसार भूखंडांची संख्या</td><td><input></td></tr>
+<tr><td>२</td><td>भूखंडांना पोच रस्ता उपलब्ध नसलेली भूखंडे</td><td><input></td></tr>
+<tr><td>३</td><td>Claimant असलेली अर्जांची संख्या</td><td><input></td></tr>
+<tr><td>४</td><td>खसरा बांधणी / लेआउट बांधणी बाहेरील भूखंडांची संख्या</td><td><textarea></textarea></td></tr>
+<tr><td>५</td><td>उच्च दाबाची विद्युत वाहिनीमुळे बाधित भूखंड</td><td><input></td></tr>
+<tr><td>६</td><td>रेल्वे आरक्षणामुळे बाधित भूखंड</td><td><input></td></tr>
+<tr><td>७</td><td>डी.पी. आरक्षण / उपयोगामुळे बाधित भूखंड</td><td><input></td></tr>
+<tr><td>८</td><td>नाला / नदी सुरक्षीत क्षेत्रातील भूखंड</td><td><textarea></textarea></td></tr>
+<tr><td>९</td><td>नियमितीकरण करता येणाऱ्या भूखंडांची संख्या</td><td><input></td></tr>
+<tr><td>१०</td><td>बांधकाम असलेली भूखंडे</td><td><input></td></tr>
+<tr><td>११</td><td>मोकळ्या भूखंडांची संख्या</td><td><input></td></tr>
+<tr><td>१२</td><td>प्राप्त अर्जांची संख्या</td><td><input></td></tr>
+<tr><td>१३</td><td>बांधकाम असलेली भूखंडे</td><td><input></td></tr>
+<tr><td>१४</td><td>अभियानातील मोकळ्या भूखंडांची संख्या</td><td><input></td></tr>
+<tr><td>१५</td><td>विक्री न झालेली व बांधकाम नसलेली भूखंडे</td><td><textarea></textarea></td></tr>
+<tr><td>१६</td><td>नियमितीकरणास पात्र भूखंड</td><td><input></td></tr>
+<tr><td>१७</td><td>मोकळी जागा सोडलेली आहे</td><td><input placeholder="आहे / नाही"></td></tr>
+<tr><td>१८</td><td>पोच रस्ता उपलब्ध आहे का</td><td><input></td></tr>
+</tbody>
+</table>
+<!-- <p style="margin-top: 14px;">
+    <b>●</b>
+    अभियानातील भूखंडधारकांनी सादर केलेल्या दस्तऐवजांच्या आधारे अभियानातील भूखंडाचा
+    ताबा / करार / नोंदणीकृत विक्रीपत्र दि. २१/१२/२०२० पूर्वीचा असल्याने महाराष्ट्र
+    गुंठेवारी विकास (नियमितीकरण) अधिनियम, २००१ अन्वये नियमितीकरणास पात्र असल्याने
+    सदर खसरा क्र. २२, मौजा – गोरेवाडा, सावन को.ऑप.हाऊ.सोसायटी या अभियानातील
+    एकूण – १८६ भूखंडांचा सी–१५ वर संलग्न अभियान नकाशा नियमितीकरणासाठी व नियमाप्रमाणे
+    वेळोवेळी पात्र भूखंडाचे नियमितीकरण शुल्क आकारून नियमितीकरण करण्याचे निर्देश
+    कृपया सदर.
+</p> -->
+
+<p style="line-height:1.7; text-align:justify; margin-top:14px;">
+    <b>●</b>
+    अभियानातील भूखंडधारकांनी सादर केलेल्या दस्तऐवजांच्या आधारे अभियानातील भूखंडाचा
+    ताबा / करार / नोंदणीकृत विक्रीपत्र दि.&nbsp;
+    <input type="text" id="notice_date" class="gov-underline wide">&nbsp;
+    पूर्वीचा असल्याने महाराष्ट्र गुंठेवारी विकास (नियमितीकरण) अधिनियम, २००१ अन्वये नियमितीकरणास पात्र असल्याने
+    सदर खसरा क्र. {{ khasra or " " }} या अभियानातील एकूण – {{ total_plots or "0" }} 
+    भूखंडांचा सी–१५ वर संलग्न अभियान नकाशा नियमितीकरणासाठी व नियमाप्रमाणे वेळोवेळी पात्र भूखंडाचे नियमितीकरण शुल्क 
+    आकारून नियमितीकरण करण्याचे निर्देश कृपया सदर
+</p>
+
+<div style="text-align:center; margin-top:25px;">
+    <button class="btn" id="add_row_btn">Add Row</button>
+    <button class="btn" id="clear_btn" style="background:#9e9e9e;border-color:#9e9e9e;">Clear</button>
+    <button class="btn" id="generate_pdf_btn">Generate PDF</button>
+</div>
+
+</div>
+</div>
+<script>
+(function () {
+
+    // Convert number to Marathi (18 → १८)
+    function toMarathiNumber(num) {
+        const m = ['०','१','२','३','४','५','६','७','८','९'];
+        return num.toString().split('').map(d => m[d]).join('');
+    }
+
+    function getNextSrNo() {
+        return document.querySelectorAll("#notice_table tbody tr").length + 1;
+    }
+
+
+    document.getElementById("add_row_btn").addEventListener("click", function () {
+
+        const tbody = document.querySelector("#notice_table tbody");
+        const sr = toMarathiNumber(getNextSrNo());
+
+        const tr = document.createElement("tr");
+        tr.classList.add("dynamic-row");
+
+        tr.innerHTML = `
+            <td>${sr}</td>
+            <td>
+                <input placeholder="तपशील प्रविष्ट करा"
+                       style="border:none;width:100%">
+            </td>
+            <td>
+                <input 
+                       style="border:none;width:80%">
+                <button type="button"
+                        class="delete-row-btn"
+                        title="ओळ काढून टाका"
+                        style="
+                            float:right;
+                            border:none;
+                            background:none;
+                            color:red;
+                            font-size:16px;
+                            font-weight:bold;
+                            cursor:pointer;
+                        ">✖</button>
+            </td>
+        `;
+
+        tbody.appendChild(tr);
+    });
+
+
+    document.querySelector("#notice_table tbody")
+        .addEventListener("click", function (e) {
+
+        if (e.target.classList.contains("delete-row-btn")) {
+            if (confirm("ही ओळ काढून टाकायची आहे का?")) {
+                e.target.closest("tr").remove();
+            }
+        }
+    });
+
+  
+    document.getElementById("clear_btn").addEventListener("click", function () {
+
+        if (!confirm("संपूर्ण माहिती साफ करायची आहे का?")) return;
+
+        // Clear subject & reference
+        document.getElementById("subject").value = "";
+        document.getElementById("reference").value = "";
+        document.getElementById("notice_date").value = "";
+        document.getElementById("khasra_no").value = "";
+        document.getElementById("cont_khasra_no").value = "";
+
+        // Clear values in fixed rows (१–१८)
+        document.querySelectorAll("#notice_table tbody tr:not(.dynamic-row)")
+            .forEach(tr => {
+                const field = tr.querySelector("input, textarea");
+                if (field) field.value = "";
+            });
+
+        //  REMOVE all dynamically added rows
+        document.querySelectorAll("#notice_table tbody tr.dynamic-row")
+            .forEach(tr => tr.remove());
+    });
+
+
+
+    document.getElementById("generate_pdf_btn").addEventListener("click", function () {
+
+        let notice_name = frappe.get_route()[1];
+
+        if (!notice_name) {
+            frappe.msgprint("Notice Name not found in route");
+            return;
+        }
+
+        let rows = [];
+
+        document.querySelectorAll("#notice_table tbody tr").forEach(tr => {
+
+            // DETAIL: read input value if exists, else text
+            let detailCell = tr.children[1];
+            let detailInput = detailCell.querySelector("input, textarea");
+            let detailValue = detailInput ? detailInput.value : detailCell.innerText.trim();
+
+            // INFO: always input/textarea
+            let infoCell = tr.children[2];
+            let infoInput = infoCell.querySelector("input, textarea");
+            let infoValue = infoInput ? infoInput.value : "";
+
+            rows.push({
+                sr: tr.children[0].innerText.trim(),
+                detail: detailValue,
+                info: infoValue
+            });
+        });
+
+        frappe.call({
+            method: "gunthewari.gunthewari.page.gunthewari_notice.gunthewari_notice.generate_pdf",
+            args: {
+                notice_name: notice_name,
+                subject: document.getElementById("subject").value,
+                reference: document.getElementById("reference").value,
+                notice_date: document.getElementById("notice_date").value,
+                rows: rows,
+                notice_name: notice_name 
+            },
+            freeze: true,
+            freeze_message: "PDF तयार होत आहे...",
+            callback: function (r) {
+                if (r.message) window.open(r.message);
+                frappe.set_route("Form", "Layout Application", notice_name);
+
+                frappe.after_ajax(() => {
+                    setTimeout(() => {
+                        if (cur_frm) {
+                            cur_frm.reload_doc();
+                        }
+                    }, 800);
+                });
+            }
+        });
+    }); 
+
+})();
+</script>
+
+</body>
+</html>

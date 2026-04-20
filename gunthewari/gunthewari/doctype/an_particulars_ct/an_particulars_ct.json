@@ -1,0 +1,278 @@
+{
+ "actions": [],
+ "creation": "2026-02-28 12:59:17.175034",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "particular_name",
+  "column_break_cjha",
+  "particular_formula",
+  "section_break_zork",
+  "particulars_formula",
+  "section_break_bxsk",
+  "particulars",
+  "regularization_charges",
+  "building_charges",
+  "is_primary_charge",
+  "column_break_ghhg",
+  "basic_rate",
+  "mutation_charges",
+  "merging_charges",
+  "enabled",
+  "section_break_nzch",
+  "grand_amount",
+  "column_break_bmfx",
+  "measurement_unit",
+  "column_break_qmje",
+  "amount_per_sq_ft",
+  "amount_per_sq_mtr",
+  "column_break_pnnq",
+  "base_line_amount",
+  "column_break_uiuq",
+  "ready_reckoner_percent",
+  "section_break_fcuh",
+  "per_period_rate_addition",
+  "column_break_vmzo",
+  "penalty_time_period",
+  "column_break_ilqo",
+  "penalty_percent_per_day",
+  "column_break_hcam",
+  "section_break_rlrf",
+  "final_amount"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fetch_from": "particulars.particular",
+   "fieldname": "particular_name",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Particular Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cjha",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "particulars.formula",
+   "fieldname": "particular_formula",
+   "fieldtype": "Small Text",
+   "label": "Particular Formula",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_zork",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "particulars.particulars_formula",
+   "fieldname": "particulars_formula",
+   "fieldtype": "Small Text",
+   "label": "Particulars",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_bxsk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "particulars",
+   "fieldtype": "Link",
+   "label": "Particular ID",
+   "options": "Particulars",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.regularization_charges",
+   "fieldname": "regularization_charges",
+   "fieldtype": "Check",
+   "label": "Regularization Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.building_charges",
+   "fieldname": "building_charges",
+   "fieldtype": "Check",
+   "label": "Building Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.is_primary_charge",
+   "fieldname": "is_primary_charge",
+   "fieldtype": "Check",
+   "label": "Is Primary Charge",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ghhg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 2,
+   "fieldname": "basic_rate",
+   "fieldtype": "Link",
+   "label": "Basic Rate",
+   "options": "Gunthewari Rate",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.mutation_charges",
+   "fieldname": "mutation_charges",
+   "fieldtype": "Check",
+   "label": "Mutation Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.merging_charges",
+   "fieldname": "merging_charges",
+   "fieldtype": "Check",
+   "label": "Merging Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.enabled",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_nzch",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "grand_amount",
+   "fieldtype": "Currency",
+   "label": "Grand Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_bmfx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "measurement_unit",
+   "fieldtype": "Select",
+   "label": "Measurement Unit",
+   "options": "Square Foot\nSquare Meter",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qmje",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "depends_on": "eval:doc.measurement_unit == \"Square Foot\"",
+   "fieldname": "amount_per_sq_ft",
+   "fieldtype": "Currency",
+   "label": "Amount Per Square Foot",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "depends_on": "eval:doc.measurement_unit == \"Square Meter\"",
+   "fieldname": "amount_per_sq_mtr",
+   "fieldtype": "Currency",
+   "label": "Amount Per Square Meter",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pnnq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "base_line_amount",
+   "fieldtype": "Currency",
+   "label": "Base Line Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uiuq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ready_reckoner_percent",
+   "fieldtype": "Percent",
+   "label": "RR %",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_fcuh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "per_period_rate_addition",
+   "fieldtype": "Currency",
+   "label": "Per Period Rate Addition",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vmzo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "penalty_time_period",
+   "fieldtype": "Select",
+   "label": "Penalty Time Period",
+   "options": "\n1 Month\n2 Month\n3 Month\n4 Month\n5 Month\n6 Month\n7 Month\n8 Month\n9 Month\n10 Month\n11 Month\n12 Month",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ilqo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "penalty_percent_per_day",
+   "fieldtype": "Percent",
+   "label": "Penalty Percent Per Day",
+   "precision": "3",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hcam",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_rlrf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "final_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Amount",
+   "non_negative": 1,
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-28 12:59:47.899505",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "AN Particulars CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

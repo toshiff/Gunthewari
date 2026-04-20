@@ -1,0 +1,495 @@
+{
+ "actions": [],
+ "autoname": "field:plot_id",
+ "creation": "2026-02-23 15:30:17.592039",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_filter_section",
+  "mouza",
+  "mouza_name",
+  "section_break_emrh",
+  "column_break_oqva",
+  "layout",
+  "layout_name",
+  "column_break_pejb",
+  "plot_id",
+  "section_break_ztxf",
+  "plot_number",
+  "column_break_nqpa",
+  "sale_deed_plot_ara",
+  "column_break_cysq",
+  "plot_area",
+  "column_break_zyrt",
+  "built_up_area",
+  "calculated_area",
+  "section_break_memp",
+  "get_layout",
+  "layout_map",
+  "view_layout_map",
+  "column_break_srfi",
+  "plot_diagram",
+  "view_plot_diagram",
+  "column_break_jxeb",
+  "draw_plot",
+  "section_break_jopz",
+  "deduct_area_for",
+  "number_of_corners",
+  "column_break_qnva",
+  "deduct_area_road_widening",
+  "column_break_jyrb",
+  "road_width",
+  "column_break_jyky",
+  "tangent_area",
+  "section_break_ozva",
+  "plot_side_ab",
+  "plot_side_ga",
+  "plot_side_gh",
+  "column_break_kxsb",
+  "plot_side_bc",
+  "plot_side_ha",
+  "column_break_drtd",
+  "plot_side_ca",
+  "plot_side_cd",
+  "column_break_sojp",
+  "plot_side_da",
+  "plot_side_de",
+  "column_break_bgtx",
+  "plot_side_ea",
+  "plot_side_ef",
+  "column_break_qsew",
+  "plot_side_fa",
+  "plot_side_fg",
+  "plot_direction_section",
+  "north_right",
+  "column_break_jstj",
+  "north_left",
+  "column_break_ioyj",
+  "north_up",
+  "column_break_eyum",
+  "north_down",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "depends_on": "eval:(doc.__islocal || doc.mouza)",
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "label": "Mouza",
+   "options": "Mouza",
+   "read_only_depends_on": "eval:!doc.__islocal"
+  },
+  {
+   "fieldname": "section_break_emrh",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_oqva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.layout",
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Layout",
+   "options": "Layout",
+   "read_only_depends_on": "eval:!doc.__islocal",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "layout.layout_name_in_eng",
+   "fieldname": "layout_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Layout Name"
+  },
+  {
+   "fieldname": "column_break_pejb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Plot ID",
+   "options": "Plot",
+   "read_only_depends_on": "eval:!doc.__islocal",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "section_break_memp",
+   "fieldtype": "Section Break",
+   "label": "Diagram"
+  },
+  {
+   "depends_on": "eval:doc.__islocal",
+   "fieldname": "get_layout",
+   "fieldtype": "Button",
+   "label": "Get Layout"
+  },
+  {
+   "fieldname": "layout_map",
+   "fieldtype": "Attach",
+   "label": "Layout Map",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.layout_map",
+   "fieldname": "view_layout_map",
+   "fieldtype": "Button",
+   "label": "View Layout Map"
+  },
+  {
+   "fieldname": "column_break_srfi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_diagram",
+   "fieldtype": "Attach",
+   "label": "Plot Diagram",
+   "mandatory_depends_on": "eval:!doc.__islocal",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.plot_diagram",
+   "fieldname": "view_plot_diagram",
+   "fieldtype": "Button",
+   "label": "View Plot Diagram"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Plot Draw",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_jxeb",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  },
+  {
+   "depends_on": "eval:(!doc.__islocal && (doc.docstatus == 0 || doc.docstatus == 2))",
+   "fieldname": "draw_plot",
+   "fieldtype": "Button",
+   "label": "Draw Plot"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Plot Draw",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "mouza.mouza_in_english",
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Mouza Name"
+  },
+  {
+   "fieldname": "search_filter_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Search Filter"
+  },
+  {
+   "fieldname": "section_break_ztxf",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "fetch_from": "plot_id.plot_number",
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "label": "Plot Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nqpa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.sale_deed_plot_area",
+   "fieldname": "sale_deed_plot_ara",
+   "fieldtype": "Float",
+   "label": "Sale Deed Plot Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cysq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.plot_area",
+   "fieldname": "plot_area",
+   "fieldtype": "Float",
+   "label": "Plot Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zyrt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.built_up_area",
+   "fieldname": "built_up_area",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Built Up Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "deduct_area_for",
+   "fieldtype": "Data",
+   "label": "Deduct Area For"
+  },
+  {
+   "fieldname": "deduct_area_road_widening",
+   "fieldtype": "Float",
+   "label": "Deduct Area Under Road Widening "
+  },
+  {
+   "depends_on": "eval:!doc.__islocal",
+   "fieldname": "section_break_jopz",
+   "fieldtype": "Section Break",
+   "label": "Plot Dimensions"
+  },
+  {
+   "fieldname": "number_of_corners",
+   "fieldtype": "Int",
+   "label": "Number Of Corners",
+   "mandatory_depends_on": "eval:!doc.__islocal",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "section_break_ozva",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_kxsb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_drtd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_sojp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bgtx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qsew",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:!doc.__islocal",
+   "fieldname": "plot_direction_section",
+   "fieldtype": "Section Break",
+   "label": "Plot Direction"
+  },
+  {
+   "default": "1",
+   "fieldname": "north_right",
+   "fieldtype": "Check",
+   "label": "North Right"
+  },
+  {
+   "fieldname": "column_break_jstj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "north_left",
+   "fieldtype": "Check",
+   "label": "North Left"
+  },
+  {
+   "fieldname": "column_break_ioyj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "north_up",
+   "fieldtype": "Check",
+   "label": "North Up"
+  },
+  {
+   "fieldname": "column_break_eyum",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "north_down",
+   "fieldtype": "Check",
+   "label": "North Down"
+  },
+  {
+   "fieldname": "column_break_qnva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "road_width",
+   "fieldtype": "Float",
+   "label": "Road Width (If Any)"
+  },
+  {
+   "fieldname": "column_break_jyrb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tangent_area",
+   "fieldtype": "Float",
+   "label": "Tangent Area (If Any)"
+  },
+  {
+   "fieldname": "column_break_jyky",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calculated_area",
+   "fieldtype": "Float",
+   "label": "System Calculated Area",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 1",
+   "fieldname": "plot_side_ab",
+   "fieldtype": "Float",
+   "label": "AB"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 7",
+   "fieldname": "plot_side_ga",
+   "fieldtype": "Float",
+   "label": "GA"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 8",
+   "fieldname": "plot_side_gh",
+   "fieldtype": "Float",
+   "label": "GH"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 2",
+   "fieldname": "plot_side_bc",
+   "fieldtype": "Float",
+   "label": "BC"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 8",
+   "fieldname": "plot_side_ha",
+   "fieldtype": "Float",
+   "label": "HA"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 3",
+   "fieldname": "plot_side_ca",
+   "fieldtype": "Float",
+   "label": "CA"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 4",
+   "fieldname": "plot_side_cd",
+   "fieldtype": "Float",
+   "label": "CD"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 4",
+   "fieldname": "plot_side_da",
+   "fieldtype": "Float",
+   "label": "DA"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners > 4",
+   "fieldname": "plot_side_de",
+   "fieldtype": "Float",
+   "label": "DE"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 5",
+   "fieldname": "plot_side_ea",
+   "fieldtype": "Float",
+   "label": "EA"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners > 5",
+   "fieldname": "plot_side_ef",
+   "fieldtype": "Float",
+   "label": "EF"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 6",
+   "fieldname": "plot_side_fa",
+   "fieldtype": "Float",
+   "label": "FA"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 7",
+   "fieldname": "plot_side_fg",
+   "fieldtype": "Float",
+   "label": "FG"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-04-11 17:24:55.992800",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Draw",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

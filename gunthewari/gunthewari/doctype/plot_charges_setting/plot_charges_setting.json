@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "autoname": "field:mouza",
+ "creation": "2026-01-31 10:41:09.822154",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mouza",
+  "mouza_name",
+  "column_break_xawr",
+  "column_break_mgnd",
+  "column_break_owzs",
+  "basic_rate_tab",
+  "basic_rate",
+  "particulars_setting_tab",
+  "particulars",
+  "penalty_setting_tab",
+  "penalty"
+ ],
+ "fields": [
+  {
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "label": "Mouza",
+   "options": "Mouza",
+   "unique": 1
+  },
+  {
+   "fetch_from": "mouza.mouza_in_english",
+   "fetch_if_empty": 1,
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Mouza Name"
+  },
+  {
+   "fieldname": "basic_rate",
+   "fieldtype": "Table",
+   "label": "Basic Rate",
+   "options": "Basic Rate CT"
+  },
+  {
+   "fieldname": "basic_rate_tab",
+   "fieldtype": "Tab Break",
+   "label": "Basic Rate"
+  },
+  {
+   "fieldname": "particulars_setting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Particulars Setting"
+  },
+  {
+   "fieldname": "particulars",
+   "fieldtype": "Table",
+   "label": "Particulars",
+   "options": "Particulars CT"
+  },
+  {
+   "fieldname": "column_break_xawr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mgnd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_owzs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.particulars",
+   "fieldname": "penalty_setting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Penalty Setting"
+  },
+  {
+   "fieldname": "penalty",
+   "fieldtype": "Table",
+   "label": "Penalty",
+   "options": "Penalty CT"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-03 11:36:11.147685",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Charges Setting",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "mouza_name"
+}

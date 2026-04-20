@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-02-10 11:07:55.008446",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-10 11:07:55.008446",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "gun-plot-drawer",
+ "owner": "Administrator",
+ "page_name": "gun-plot-drawer",
+ "roles": [
+  {
+   "role": "GUN CEA"
+  },
+  {
+   "role": "GUN EE"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Plot Drawer"
+}

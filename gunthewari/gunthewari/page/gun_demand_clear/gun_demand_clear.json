@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-02-05 11:08:21.749601",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-05 11:09:13.575976",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "gun-demand-clear",
+ "owner": "Administrator",
+ "page_name": "gun-demand-clear",
+ "roles": [
+  {
+   "role": "GUN CEA"
+  },
+  {
+   "role": "Gunthewari Admin"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Clear Demand"
+}

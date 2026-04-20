@@ -1,0 +1,35 @@
+{
+ "content": null,
+ "creation": "2026-01-25 22:23:15.154727",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-25 23:44:47.011876",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "erp-chatbot",
+ "owner": "Administrator",
+ "page_name": "erp-chatbot",
+ "roles": [
+  {
+   "role": "GUN CEA"
+  },
+  {
+   "role": "GUN Chairman"
+  },
+  {
+   "role": "GUN EE"
+  },
+  {
+   "role": "GUN GM"
+  },
+  {
+   "role": "Gunthewari Admin"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "ERP Chatbot"
+}

@@ -1,0 +1,106 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-16 12:10:25.538112",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "f_name",
+  "column_break_igck",
+  "m_name",
+  "column_break_kynr",
+  "sur_name",
+  "column_break_vnvr",
+  "owner_name",
+  "section_break_xufw",
+  "address",
+  "enabled",
+  "source_plot_id"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "f_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "m_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Middle Name"
+  },
+  {
+   "columns": 2,
+   "fieldname": "sur_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Last Name"
+  },
+  {
+   "columns": 4,
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "ADDRESS"
+  },
+  {
+   "fieldname": "column_break_igck",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kynr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_xufw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_vnvr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "label": "Owner Name",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_plot_id",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "source_plot_id",
+   "options": "Plot",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-17 14:39:23.376096",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Owner CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

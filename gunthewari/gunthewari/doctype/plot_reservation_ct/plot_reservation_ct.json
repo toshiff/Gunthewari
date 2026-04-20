@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-22 14:37:22.999811",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "reservation_type",
+  "unreservation_type",
+  "column_break_kmml",
+  "action_by",
+  "date_and_time",
+  "section_break_hasa",
+  "reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "reservation_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Reservation Type",
+   "options": "Reservation Type"
+  },
+  {
+   "fieldname": "unreservation_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Unreservation Type",
+   "options": "Unreservation Type"
+  },
+  {
+   "fieldname": "column_break_kmml",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Reason"
+  },
+  {
+   "fieldname": "action_by",
+   "fieldtype": "Data",
+   "label": "Action By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date_and_time",
+   "fieldtype": "Data",
+   "label": "Date and Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_hasa",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-24 11:17:19.470434",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Reservation CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

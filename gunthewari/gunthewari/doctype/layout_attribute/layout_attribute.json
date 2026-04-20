@@ -1,0 +1,220 @@
+{
+ "actions": [],
+ "creation": "2026-02-05 11:56:24.135801",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_layout_section",
+  "layout",
+  "section_break_ixnr",
+  "layout_number",
+  "division",
+  "division_name",
+  "regularization_date",
+  "column_break_voxa",
+  "layout_name_in_eng",
+  "mouza",
+  "mouza_name",
+  "layout_mouza_khasra",
+  "column_break_tzws",
+  "layout_name_in_mar",
+  "khasra",
+  "column_break_tyjw",
+  "layout_area",
+  "total_no_of_plots",
+  "column_break_etqg",
+  "layout_depth",
+  "enabled",
+  "is_regularized",
+  "remarks_section",
+  "remarks",
+  "layout_owner_details_section",
+  "layout_owner"
+ ],
+ "fields": [
+  {
+   "fieldname": "layout_number",
+   "fieldtype": "Data",
+   "label": "Layout Number"
+  },
+  {
+   "depends_on": "eval:doc.is_regularized == 1",
+   "fieldname": "regularization_date",
+   "fieldtype": "Date",
+   "label": "Regularization Date",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_regularized",
+   "fieldtype": "Check",
+   "label": "Is Regularized",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_voxa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_name_in_eng",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Layout Name In English"
+  },
+  {
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Division",
+   "options": "Division",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "division.division_name",
+   "fieldname": "division_name",
+   "fieldtype": "Data",
+   "label": "Division Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "layout_mouza_khasra",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Mouza Khasra",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tzws",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_name_in_mar",
+   "fieldtype": "Data",
+   "label": "Layout Name In Marathi"
+  },
+  {
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Mouza",
+   "options": "Mouza",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "mouza.mouza_in_english",
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "label": "Mouza Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tyjw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_area",
+   "fieldtype": "Float",
+   "label": "Layout Area"
+  },
+  {
+   "fieldname": "khasra",
+   "fieldtype": "Table MultiSelect",
+   "label": "Khasra",
+   "options": "Khasra Number Table",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_etqg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_depth",
+   "fieldtype": "Float",
+   "label": "Layout Depth"
+  },
+  {
+   "fieldname": "total_no_of_plots",
+   "fieldtype": "Int",
+   "label": "Total Number of Plots",
+   "non_negative": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "depends_on": "eval:doc.layout",
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "label": "Layout",
+   "options": "Layout"
+  },
+  {
+   "depends_on": "eval:doc.layout",
+   "fieldname": "section_break_ixnr",
+   "fieldtype": "Section Break",
+   "label": "Layout Details"
+  },
+  {
+   "fieldname": "search_layout_section",
+   "fieldtype": "Section Break",
+   "label": "Search Layout"
+  },
+  {
+   "depends_on": "eval:doc.layout",
+   "fieldname": "layout_owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Layout Owner Details"
+  },
+  {
+   "fieldname": "layout_owner",
+   "fieldtype": "Table",
+   "label": "Layout Owner",
+   "options": "Layout Owner CT"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-04-07 15:38:00.024293",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Layout Attribute",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "layout_name_in_eng"
+}

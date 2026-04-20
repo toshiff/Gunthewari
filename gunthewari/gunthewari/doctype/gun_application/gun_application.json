@@ -1,0 +1,285 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "GUN-.YY.-.########",
+ "creation": "2026-01-08 11:11:31.283667",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_details_tab",
+  "company",
+  "column_break_vfmn",
+  "application_id",
+  "application_details_section",
+  "user_id",
+  "layout_name_e",
+  "layout",
+  "status",
+  "division",
+  "column_break_sesv",
+  "pin_code",
+  "layout_mouza",
+  "mouza_id",
+  "is_court_case",
+  "is_system_generated",
+  "column_break_yugo",
+  "mobile_no",
+  "layout_mouza_khasra",
+  "issubmit",
+  "is_reserved",
+  "column_break_spqi",
+  "trans_date",
+  "layout_khasra",
+  "is_ack",
+  "address_details_section",
+  "c_address",
+  "property_details_tab",
+  "property_details",
+  "owner_details_tab",
+  "owner_details",
+  "demand_details_tab",
+  "initial_demand"
+ ],
+ "fields": [
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "label": "USER_ID"
+  },
+  {
+   "fieldname": "c_address",
+   "fieldtype": "Small Text",
+   "label": "C_ADDRESS"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Int",
+   "label": "PIN_CODE"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "MOBILE_NO",
+   "length": 10,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "layout_mouza_khasra",
+   "fieldtype": "Data",
+   "label": "LAYOUT_MOUZA_KHASRA"
+  },
+  {
+   "fieldname": "layout_mouza",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "LAYOUT_MOUZA"
+  },
+  {
+   "fieldname": "layout_khasra",
+   "fieldtype": "Data",
+   "label": "LAYOUT_KHASRA"
+  },
+  {
+   "fieldname": "layout_name_e",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "LAYOUT_NAME_E"
+  },
+  {
+   "default": "0",
+   "fieldname": "status",
+   "fieldtype": "Check",
+   "label": "STATUS"
+  },
+  {
+   "fieldname": "trans_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "TRANS_DATE"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_court_case",
+   "fieldtype": "Check",
+   "label": "IS_COURT_CASE"
+  },
+  {
+   "default": "0",
+   "fieldname": "issubmit",
+   "fieldtype": "Check",
+   "label": "ISSUBMIT"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_ack",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "IS_ACK"
+  },
+  {
+   "fieldname": "application_details_section",
+   "fieldtype": "Section Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "column_break_sesv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_yugo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_spqi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_details_section",
+   "fieldtype": "Section Break",
+   "label": "Address Details"
+  },
+  {
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "label": "LAYOUT",
+   "options": "Layout"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "property_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Property Details"
+  },
+  {
+   "fieldname": "property_details",
+   "fieldtype": "Table",
+   "label": "Property Details",
+   "options": "GUN Property"
+  },
+  {
+   "fieldname": "owner_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Owner Details"
+  },
+  {
+   "fieldname": "owner_details",
+   "fieldtype": "Table",
+   "label": "Owner Details",
+   "options": "GUN Owner"
+  },
+  {
+   "fieldname": "mouza_id",
+   "fieldtype": "Link",
+   "label": "Mouza ID",
+   "options": "Mouza"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_reserved",
+   "fieldtype": "Check",
+   "label": "Is Reserved",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Demand Details"
+  },
+  {
+   "fieldname": "initial_demand",
+   "fieldtype": "Table",
+   "label": "Initial Demand",
+   "options": "GUN Web Demand"
+  },
+  {
+   "fetch_from": "mouza_id.division",
+   "fetch_if_empty": 1,
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "label": "DIVISION",
+   "options": "Division"
+  },
+  {
+   "fieldname": "column_break_vfmn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Int",
+   "label": "Application ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-15 14:41:46.532521",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "GUN Application",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "if_owner": 1,
+   "read": 1,
+   "role": "GUN Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN Chairman",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,93 @@
+[
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-02-04 12:44:53.007975",
+  "name": "GUN AE II",
+  "restrict_to_domain": null,
+  "role_name": "GUN AE II",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2025-12-18 11:01:51.002853",
+  "name": "Gunthewari Admin",
+  "restrict_to_domain": null,
+  "role_name": "Gunthewari Admin",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-13 12:13:09.312199",
+  "name": "GUN CEA",
+  "restrict_to_domain": null,
+  "role_name": "GUN CEA",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-13 12:13:26.839515",
+  "name": "GUN EE",
+  "restrict_to_domain": null,
+  "role_name": "GUN EE",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-13 12:13:35.704136",
+  "name": "GUN GM",
+  "restrict_to_domain": null,
+  "role_name": "GUN GM",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-13 12:13:51.415976",
+  "name": "GUN Chairman",
+  "restrict_to_domain": null,
+  "role_name": "GUN Chairman",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-02-06 14:55:10.111762",
+  "name": "GUN Clerk",
+  "restrict_to_domain": null,
+  "role_name": "GUN Clerk",
+  "two_factor_auth": 0
+ }
+]

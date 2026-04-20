@@ -1,0 +1,231 @@
+{
+ "actions": [],
+ "creation": "2026-01-24 13:23:42.076291",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "plot_area_tab",
+  "search_filters_section",
+  "company",
+  "column_break_vklj",
+  "plot_id",
+  "column_break_wpph",
+  "plot_number",
+  "plot_area_details_section",
+  "sale_deed_date",
+  "column_break_irvr",
+  "plot_area",
+  "column_break_iwva",
+  "built_up_area",
+  "construction_area_tab",
+  "name__address_tab",
+  "section_break_ntlu",
+  "mobile_number",
+  "column_break_umpy",
+  "plot_type",
+  "column_break_syvi",
+  "column_break_pcce",
+  "section_break_hoop",
+  "owner_details",
+  "sale_deed_area_tab",
+  "sale_deed_area_details_section",
+  "plot_area_sq_ft",
+  "construction_area_sq_ft",
+  "column_break_oyoy",
+  "plot_area_sq_mtr",
+  "construction_area_sq_mtr",
+  "sale_deed_date_tab"
+ ],
+ "fields": [
+  {
+   "fieldname": "plot_area_tab",
+   "fieldtype": "Tab Break",
+   "label": "Plot Area"
+  },
+  {
+   "fieldname": "plot_area_sq_ft",
+   "fieldtype": "Float",
+   "label": "Plot Area (Sq. Ft.)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "construction_area_tab",
+   "fieldtype": "Tab Break",
+   "label": "Construction Area"
+  },
+  {
+   "fieldname": "name__address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Name & Address"
+  },
+  {
+   "fieldname": "sale_deed_area_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sale Deed Area"
+  },
+  {
+   "fieldname": "sale_deed_date_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sale Deed Date"
+  },
+  {
+   "fieldname": "construction_area_sq_ft",
+   "fieldtype": "Float",
+   "label": "Construction Area (Sq Ft.)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_oyoy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_area_sq_mtr",
+   "fieldtype": "Float",
+   "label": "Plot Area (Sq. Mtr.)"
+  },
+  {
+   "fieldname": "construction_area_sq_mtr",
+   "fieldtype": "Float",
+   "label": "Construction Area (Sq. Mtr.)"
+  },
+  {
+   "fieldname": "sale_deed_date",
+   "fieldtype": "Date",
+   "label": "Sale Deed Date"
+  },
+  {
+   "fieldname": "column_break_irvr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_area",
+   "fieldtype": "Float",
+   "label": "Plot Area"
+  },
+  {
+   "fieldname": "column_break_iwva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "built_up_area",
+   "fieldtype": "Float",
+   "label": "Built-up Area"
+  },
+  {
+   "fieldname": "section_break_ntlu",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "column_break_umpy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_syvi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_hoop",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Owner Details"
+  },
+  {
+   "fieldname": "search_filters_section",
+   "fieldtype": "Section Break",
+   "label": "Search Filters"
+  },
+  {
+   "description": "Enter the Plot ID",
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "label": "Plot ID",
+   "options": "Plot"
+  },
+  {
+   "fieldname": "column_break_vklj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_area_details_section",
+   "fieldtype": "Section Break",
+   "label": "Plot Area Details"
+  },
+  {
+   "fieldname": "sale_deed_area_details_section",
+   "fieldtype": "Section Break",
+   "label": "Sale Deed Area Details"
+  },
+  {
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "label": "Plot Number"
+  },
+  {
+   "fieldname": "column_break_wpph",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pcce",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.mobile_number",
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Organization",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "owner_details",
+   "fieldtype": "Table",
+   "label": "Owner Details",
+   "options": "Plot Owner CT"
+  },
+  {
+   "fieldname": "plot_type",
+   "fieldtype": "Select",
+   "label": "Plot Type",
+   "options": "Agriculture\nIndustrial\nResidential\nCommercial"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-02-24 16:53:42.222034",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Attribute",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

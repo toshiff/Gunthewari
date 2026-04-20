@@ -1,0 +1,187 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-03 10:54:35.217517",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "particulars_formula",
+  "section_break_fmmn",
+  "particulars",
+  "regularization_charges",
+  "merging_charges",
+  "column_break_evfh",
+  "basic_rate",
+  "mutation_charges",
+  "separation_charges",
+  "column_break_lvnc",
+  "measurement_unit",
+  "amount_per_sq_ft",
+  "amount_per_sq_mtr",
+  "building_charges",
+  "section_break_iift",
+  "per_period_rate_addition",
+  "column_break_guom",
+  "penalty_time_period",
+  "column_break_yfzn",
+  "penalty_percent_per_day",
+  "enabled"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "particulars",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Particular ID",
+   "options": "Particulars"
+  },
+  {
+   "fetch_from": "particulars.particulars_formula",
+   "fieldname": "particulars_formula",
+   "fieldtype": "Small Text",
+   "label": "Particulars Formula"
+  },
+  {
+   "columns": 2,
+   "fieldname": "basic_rate",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Basic Rate",
+   "options": "Gunthewari Rate"
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.regularization_charges",
+   "fieldname": "regularization_charges",
+   "fieldtype": "Check",
+   "label": "Regularization Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.mutation_charges",
+   "fieldname": "mutation_charges",
+   "fieldtype": "Check",
+   "label": "Mutation Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.building_charges",
+   "fieldname": "building_charges",
+   "fieldtype": "Check",
+   "label": "Building Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.merging_charges",
+   "fieldname": "merging_charges",
+   "fieldtype": "Check",
+   "label": "Merging Charges",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "measurement_unit",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Measurement Unit",
+   "options": "\nSquare Foot\nSquare Meter",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.measurement_unit == \"Square Foot\"",
+   "fieldname": "amount_per_sq_ft",
+   "fieldtype": "Currency",
+   "label": "Amount Per Square Foot",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.measurement_unit == \"Square Meter\"",
+   "fieldname": "amount_per_sq_mtr",
+   "fieldtype": "Currency",
+   "label": "Amount Per Square Meter",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_fmmn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_evfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lvnc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_iift",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "per_period_rate_addition",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Per Period Rate Addition"
+  },
+  {
+   "fieldname": "column_break_guom",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "default": "2 Month",
+   "fieldname": "penalty_time_period",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Penalty Time Period",
+   "options": "1 Month\n2 Month\n3 Month\n4 Month\n5 Month\n6 Month\n7 Month\n8 Month\n9 Month\n10 Month\n11 Month\n12 Month"
+  },
+  {
+   "fieldname": "column_break_yfzn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "penalty_percent_per_day",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Penalty Percent Per Day"
+  },
+  {
+   "default": "0",
+   "fetch_from": "particulars.separation_charges",
+   "fieldname": "separation_charges",
+   "fieldtype": "Check",
+   "label": "Separation Charges",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-24 17:05:40.217838",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Penalty CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,35 @@
+{
+ "content": null,
+ "creation": "2026-01-16 11:01:30.289517",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-16 11:18:50.087191",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "gun-num-layout-app",
+ "owner": "Administrator",
+ "page_name": "gun-num-layout-app",
+ "roles": [
+  {
+   "role": "Gunthewari Admin"
+  },
+  {
+   "role": "GUN CEA"
+  },
+  {
+   "role": "GUN Chairman"
+  },
+  {
+   "role": "GUN EE"
+  },
+  {
+   "role": "GUN GM"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Layout Applicaiton"
+}

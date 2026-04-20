@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "autoname": "PA.#####",
+ "creation": "2026-02-28 11:37:30.604948",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "area_details_section",
+  "plot_id",
+  "column_break_dtxh",
+  "plot_area",
+  "column_break_rliu",
+  "calculated_plot_area",
+  "column_break_udnb",
+  "rest_plot_area",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "area_details_section",
+   "fieldtype": "Section Break",
+   "label": "Area Details"
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "label": "Plot ID",
+   "options": "Plot"
+  },
+  {
+   "fieldname": "column_break_dtxh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.plot_area",
+   "fieldname": "plot_area",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Plot Area",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rliu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calculated_plot_area",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Calculated Plot Area",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_udnb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rest_plot_area",
+   "fieldtype": "Float",
+   "label": "Remaining Plot Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Plot Area",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-02-28 16:03:08.088129",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Area",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "cancel": 1,
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

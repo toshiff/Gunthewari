@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:mouza_number",
+ "creation": "2025-12-18 12:30:44.649366",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_rszc",
+  "mouza_number",
+  "column_break_crps",
+  "is_system_generated",
+  "column_break_dalk",
+  "enabled",
+  "column_break_rhoj",
+  "section_break_owxu",
+  "mouza_in_english",
+  "column_break_vgbi",
+  "mouza_in_marathi",
+  "column_break_dlco",
+  "abbr",
+  "column_break_kbvt",
+  "division"
+ ],
+ "fields": [
+  {
+   "fieldname": "mouza_number",
+   "fieldtype": "Int",
+   "label": "Mouza Number",
+   "unique": 1
+  },
+  {
+   "fieldname": "mouza_in_english",
+   "fieldtype": "Data",
+   "label": "Mouza in English"
+  },
+  {
+   "fieldname": "mouza_in_marathi",
+   "fieldtype": "Data",
+   "label": "Mouza in Marathi"
+  },
+  {
+   "fieldname": "abbr",
+   "fieldtype": "Data",
+   "label": "Abbr"
+  },
+  {
+   "fieldname": "section_break_rszc",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_crps",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dalk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rhoj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_owxu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_vgbi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dlco",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kbvt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is System Generated"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "label": "Division",
+   "options": "Division"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-02 11:30:17.960473",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Mouza",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN Chairman",
+   "select": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "mouza_in_english"
+}

@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "creation": "2026-01-23 21:19:38.011650",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_filter_section",
+  "company",
+  "column_break_gadj",
+  "applicant_id",
+  "column_break_ntre",
+  "plot_id",
+  "memo_details_section",
+  "event",
+  "memo_proof",
+  "column_break_dyxe",
+  "mobile_no",
+  "memo_date",
+  "column_break_kzts",
+  "plot_number",
+  "document_attachment",
+  "remarks_section",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fetch_from": "plot_id.applicant_id",
+   "fieldname": "applicant_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Applicant ID",
+   "options": "GUN Application",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Plot ID",
+   "options": "Plot",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gadj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ntre",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "applicant_id.mobile_no",
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No",
+   "read_only_depends_on": "eval:doc.mobile_no"
+  },
+  {
+   "fieldname": "event",
+   "fieldtype": "Select",
+   "label": "Event",
+   "options": "Memo for Pre-Compliance of Demand\nMemo for Pre-Compliance of Regularization\nMemo for Post RL Compliance"
+  },
+  {
+   "default": "Today",
+   "fieldname": "memo_date",
+   "fieldtype": "Date",
+   "label": "Memo Date"
+  },
+  {
+   "fetch_from": "plot_id.plot_number",
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "label": "Plot Number",
+   "read_only_depends_on": "eval:doc.plot_number"
+  },
+  {
+   "fieldname": "document_attachment",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "Upload Document (If Any)"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "memo_proof",
+   "fieldtype": "Attach",
+   "label": "Memo Proof (If Any)"
+  },
+  {
+   "fieldname": "search_filter_section",
+   "fieldtype": "Section Break",
+   "label": "Search Filter"
+  },
+  {
+   "depends_on": "eval:(doc.applicant_id || doc.plot_id)",
+   "fieldname": "memo_details_section",
+   "fieldtype": "Section Break",
+   "label": "Memo Details"
+  },
+  {
+   "fieldname": "column_break_dyxe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kzts",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:(doc.applicant_id || doc.plot_id)",
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks / Reason"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks / Reason",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-02 14:36:29.134806",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Memo",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

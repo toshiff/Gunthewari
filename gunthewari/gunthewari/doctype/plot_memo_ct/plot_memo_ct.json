@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "autoname": "M-.#########",
+ "creation": "2026-01-23 21:57:47.199473",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "event",
+  "source_row_id",
+  "column_break_xbin",
+  "memo_date",
+  "column_break_agfi",
+  "memo_proof",
+  "column_break_aboc",
+  "document_attachment",
+  "column_break_gwfb",
+  "memo_given_by",
+  "column_break_wmtb",
+  "compliance",
+  "section_break_ktay",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "event",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Event",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xbin",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "memo_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Memo Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_agfi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "memo_proof",
+   "fieldtype": "Attach",
+   "label": "Memo Proof",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_aboc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "document_attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Document"
+  },
+  {
+   "fieldname": "section_break_ktay",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gwfb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "memo_given_by",
+   "fieldtype": "Data",
+   "label": "Memo Given By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wmtb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "No",
+   "fieldname": "compliance",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Compliance",
+   "options": "Yes\nNo"
+  },
+  {
+   "fieldname": "source_row_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "source_row_id",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-11 11:12:05.878292",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Memo CT",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

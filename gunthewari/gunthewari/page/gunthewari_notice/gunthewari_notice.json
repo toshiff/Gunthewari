@@ -1,0 +1,35 @@
+{
+ "content": null,
+ "creation": "2026-02-04 12:15:49.378056",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-11 11:15:57.601455",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "gunthewari-notice",
+ "owner": "Administrator",
+ "page_name": "gunthewari-notice",
+ "roles": [
+  {
+   "role": "Gunthewari Admin"
+  },
+  {
+   "role": "GUN CEA"
+  },
+  {
+   "role": "GUN Chairman"
+  },
+  {
+   "role": "GUN EE"
+  },
+  {
+   "role": "GUN GM"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Notice "
+}

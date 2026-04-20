@@ -1,0 +1,604 @@
+{
+ "actions": [],
+ "autoname": "DN-.#########",
+ "creation": "2026-01-28 17:43:56.027714",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "plot_details_section",
+  "plot_id",
+  "column_break_dvnc",
+  "plot_number",
+  "column_break_ucpy",
+  "applicant_id",
+  "column_break_kpii",
+  "market_value",
+  "column_break_fshu",
+  "land_rate",
+  "column_break_vesi",
+  "company",
+  "charges_section",
+  "regularization_charges",
+  "column_break_qzjj",
+  "building_charges",
+  "column_break_mcqh",
+  "mutation_charges",
+  "column_break_gluh",
+  "merging_charges",
+  "column_break_usbs",
+  "separation_charges",
+  "particulars_section",
+  "demand_particulars",
+  "section_break_aitk",
+  "total_final_amount_1",
+  "amount_1_due_date",
+  "column_break_ghbv",
+  "total_final_amount_2",
+  "amount_2_due_date",
+  "column_break_uqoq",
+  "total_final_amount_3",
+  "amount_3_due_date",
+  "column_break_yrhe",
+  "total_final_amount_4",
+  "amount_4_due_date",
+  "column_break_wile",
+  "total_final_amount_5",
+  "amount_5_due_date",
+  "column_break_ajfu",
+  "total_final_amount_6",
+  "amount_6_due_date",
+  "section_break_lpyz",
+  "paid_amount",
+  "deposted_amount",
+  "payment_id",
+  "column_break_lxnn",
+  "login_user_full_name",
+  "clear_request_approved_by",
+  "column_break_fkaz",
+  "manually_cleared__by_user",
+  "clearing_date",
+  "column_break_fagp",
+  "payment_status",
+  "advice_note_id",
+  "column_break_yshk",
+  "demand_generation_id",
+  "advice_note_verification_id",
+  "column_break_khkl",
+  "demand_verification_id",
+  "journal_voucher",
+  "checks_section",
+  "cleared",
+  "column_break_jine",
+  "is_cleared_manually",
+  "column_break_csfj",
+  "deleted",
+  "column_break_ixem",
+  "is_deposited_amount",
+  "column_break_xqaj",
+  "is_advice_note",
+  "column_break_fhug",
+  "penalty",
+  "mode_of_collection_section",
+  "cash",
+  "column_break_ljjk",
+  "netbanking",
+  "column_break_cpsk",
+  "card",
+  "section_break_hsog",
+  "remarks",
+  "column_break_wiqn",
+  "plot_id_barcode"
+ ],
+ "fields": [
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Plot ID",
+   "options": "Plot",
+   "read_only": 1
+  },
+  {
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Plot Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "applicant_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Applicant ID",
+   "options": "GUN Application",
+   "read_only": 1
+  },
+  {
+   "fieldname": "market_value",
+   "fieldtype": "Currency",
+   "label": "Market Value",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "cleared",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Cleared"
+  },
+  {
+   "fieldname": "land_rate",
+   "fieldtype": "Currency",
+   "label": "Land Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "clearing_date",
+   "fieldtype": "Date",
+   "label": "Clearing Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_deposited_amount",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Deposited Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_final_amount_1",
+   "fieldtype": "Currency",
+   "label": "1. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_final_amount_2",
+   "fieldtype": "Currency",
+   "label": "2. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_final_amount_3",
+   "fieldtype": "Currency",
+   "label": "3. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_final_amount_4",
+   "fieldtype": "Currency",
+   "label": "4. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_final_amount_5",
+   "fieldtype": "Currency",
+   "label": "5. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_final_amount_6",
+   "fieldtype": "Currency",
+   "label": "6. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dvnc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ucpy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kpii",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fshu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vesi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_aitk",
+   "fieldtype": "Section Break",
+   "label": "Demand Details"
+  },
+  {
+   "fieldname": "column_break_ghbv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_uqoq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_yrhe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wile",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ajfu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amount_1_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (1st Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_2_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (2nd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_3_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (3rd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_4_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (4th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_5_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (5th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_6_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (6th Due Date)",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.is_deposited_amount == 1",
+   "fieldname": "deposted_amount",
+   "fieldtype": "Currency",
+   "label": "Deposted Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "plot_details_section",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_lpyz",
+   "fieldtype": "Section Break",
+   "label": "Demand Types"
+  },
+  {
+   "fieldname": "column_break_lxnn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cleared_manually",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Cancelled",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.is_cleared_manually == 1",
+   "fieldname": "manually_cleared__by_user",
+   "fieldtype": "Data",
+   "label": "Cancelled By User",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "deleted",
+   "fieldtype": "Check",
+   "label": "Deleted"
+  },
+  {
+   "fieldname": "plot_id_barcode",
+   "fieldtype": "Barcode",
+   "hidden": 1,
+   "label": "Plot ID Barcode",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_fkaz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fagp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_hsog",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_wiqn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Unpaid",
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPaid\nUnpaid"
+  },
+  {
+   "fieldname": "column_break_yshk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.is_advice_note == 0",
+   "fieldname": "demand_generation_id",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Demand Generation ID",
+   "options": "Demand Generation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_khkl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.is_advice_note == 0",
+   "fieldname": "demand_verification_id",
+   "fieldtype": "Link",
+   "label": "Demand Verification ID",
+   "options": "Demand Verification",
+   "read_only": 1
+  },
+  {
+   "fieldname": "clear_request_approved_by",
+   "fieldtype": "Data",
+   "label": "Cancel Request Approved By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "label": "Paid Amount"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_advice_note",
+   "fieldtype": "Check",
+   "label": "Is Advice Note",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.is_advice_note == 1",
+   "fieldname": "advice_note_id",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Advice Note ID",
+   "options": "Advice Note"
+  },
+  {
+   "depends_on": "eval:doc.is_advice_note == 1",
+   "fieldname": "advice_note_verification_id",
+   "fieldtype": "Link",
+   "label": "Advice Note Verification ID",
+   "options": "Advice Note Verification"
+  },
+  {
+   "fieldname": "login_user_full_name",
+   "fieldtype": "Data",
+   "label": "Demand Created By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "charges_section",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "column_break_qzjj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "building_charges",
+   "fieldtype": "Check",
+   "label": "Building Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mcqh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "mutation_charges",
+   "fieldtype": "Check",
+   "label": "Mutation Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gluh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "merging_charges",
+   "fieldtype": "Check",
+   "label": "Merging Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_usbs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "separation_charges",
+   "fieldtype": "Check",
+   "label": "Separation Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "particulars_section",
+   "fieldtype": "Section Break",
+   "label": "Particulars"
+  },
+  {
+   "fieldname": "demand_particulars",
+   "fieldtype": "Table",
+   "label": "Demand Particulars",
+   "options": "Aggrigate Particulars CT",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "regularization_charges",
+   "fieldtype": "Check",
+   "label": "Regularization Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "checks_section",
+   "fieldtype": "Section Break",
+   "label": "Checks"
+  },
+  {
+   "fieldname": "column_break_jine",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_csfj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ixem",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xqaj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fhug",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "penalty",
+   "fieldtype": "Check",
+   "label": "Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mode_of_collection_section",
+   "fieldtype": "Section Break",
+   "label": "Mode of Collection"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_ljjk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "netbanking",
+   "fieldtype": "Check",
+   "label": "NetBanking"
+  },
+  {
+   "fieldname": "column_break_cpsk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "card",
+   "fieldtype": "Check",
+   "label": "Card"
+  },
+  {
+   "fieldname": "journal_voucher",
+   "fieldtype": "Link",
+   "label": "Journal Voucher",
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_id",
+   "fieldtype": "Data",
+   "label": "Payment ID",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-15 12:28:17.692327",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Demand",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

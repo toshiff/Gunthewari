@@ -1,0 +1,77 @@
+{
+ "actions": [],
+ "creation": "2026-02-14 15:05:10.996596",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "column_break_ukpl",
+  "plot_id",
+  "section_break_yjpl",
+  "get_details",
+  "memo_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_ukpl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "label": "Plot ID",
+   "options": "Plot"
+  },
+  {
+   "fieldname": "section_break_yjpl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "get_details",
+   "fieldtype": "Button",
+   "label": "Get Details"
+  },
+  {
+   "fieldname": "memo_details",
+   "fieldtype": "Table",
+   "label": "Memo Details",
+   "options": "Plot Memo CT"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-02-14 16:30:07.604273",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Memo Compliance",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

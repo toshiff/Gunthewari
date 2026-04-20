@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "creation": "2026-02-14 13:10:52.660626",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_filters_section",
+  "company",
+  "column_break_rmva",
+  "layout",
+  "section_break_qwzq",
+  "get_details",
+  "layout_reservation"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_filters_section",
+   "fieldtype": "Section Break",
+   "label": "Search Filters"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Organization",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rmva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "label": "Layout",
+   "options": "Layout"
+  },
+  {
+   "depends_on": "eval:doc.layout",
+   "fieldname": "section_break_qwzq",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "layout_reservation",
+   "fieldtype": "Table",
+   "label": "Layout Reservation",
+   "options": "Layout Reservation CT"
+  },
+  {
+   "fieldname": "get_details",
+   "fieldtype": "Button",
+   "label": "Get Details"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-02-14 13:20:42.760262",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Layout Reservation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

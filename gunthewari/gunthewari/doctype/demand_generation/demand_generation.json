@@ -1,0 +1,814 @@
+{
+ "actions": [],
+ "autoname": "DG-.#########",
+ "creation": "2026-01-31 14:06:18.519747",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "plot_details_tab",
+  "plot_details_section",
+  "plot_id",
+  "mouza",
+  "mouza_name",
+  "applicant_id",
+  "column_break_cgjd",
+  "plot_number",
+  "khasra",
+  "pending_installment_amount",
+  "column_break_izvl",
+  "layout_number",
+  "sale_deed_date",
+  "column_break_cztq",
+  "layout",
+  "layout_name",
+  "company",
+  "area_details_section",
+  "plot_area_sq_ft",
+  "construction_area_sq_ft",
+  "column_break_lhci",
+  "plot_area_sq_mtr",
+  "construction_area_sq_mtr",
+  "sale_deed_area_details_section",
+  "sale_deed_plot_area",
+  "column_break_rped",
+  "sale_deed_construction_area",
+  "owner_details_section",
+  "mobile_number",
+  "column_break_tfhy",
+  "column_break_lubf",
+  "column_break_omek",
+  "section_break_doav",
+  "owner_details",
+  "demand_details_tab",
+  "values_section",
+  "market_value",
+  "column_break_rsrf",
+  "cts_sheet_no",
+  "column_break_muwo",
+  "cts_no",
+  "column_break_pycp",
+  "land_rate",
+  "section_break_ooqp",
+  "basic_rate",
+  "column_break_pkba",
+  "basic_rate_name",
+  "basic_rate_in_mar",
+  "new_owner_details_section",
+  "new_owner_details",
+  "section_break_mfyj",
+  "regularization_charges",
+  "column_break_bjcw",
+  "building_charges",
+  "column_break_jpma",
+  "mutation_charges",
+  "column_break_hpow",
+  "merging_charges",
+  "column_break_dicy",
+  "separation_charges",
+  "section_break_chsz",
+  "charge_view_buttons",
+  "section_break_rikt",
+  "regularization_particulars",
+  "building_particulars",
+  "mutation_particulars",
+  "merging_particulars",
+  "separation_particulars",
+  "section_break_lfyp",
+  "nbsp_column",
+  "calculate_demand",
+  "column_break_wdfz",
+  "mode_of_transfer",
+  "section_break_uvrc",
+  "total_final_amount_1",
+  "amount_1_due_date",
+  "column_break_rjwn",
+  "total_final_amount_2",
+  "amount_2_due_date",
+  "column_break_nngr",
+  "total_final_amount_3",
+  "amount_3_due_date",
+  "column_break_uzni",
+  "total_final_amount_4",
+  "amount_4_due_date",
+  "column_break_qohq",
+  "total_final_amount_5",
+  "amount_5_due_date",
+  "column_break_eiag",
+  "total_final_amount_6",
+  "amount_6_due_date",
+  "demand_conditions_tab",
+  "conditions_section",
+  "conditions",
+  "add_selected_condition",
+  "selected_conditions",
+  "blank_conditions",
+  "section_break_ayhj",
+  "user",
+  "column_break_nhjy",
+  "login_user_full_name",
+  "column_break_euig",
+  "date_of_posting",
+  "column_break_xwrj",
+  "time_of_posting",
+  "section_break_adzd",
+  "column_break_piyj",
+  "column_break_cart",
+  "column_break_pgyx",
+  "generate_demand",
+  "column_break_qfms",
+  "column_break_swim"
+ ],
+ "fields": [
+  {
+   "fieldname": "plot_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "plot_details_section",
+   "fieldtype": "Section Break",
+   "label": "General Details"
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "label": "Plot ID",
+   "options": "Plot",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "layout.layout_number",
+   "fieldname": "layout_number",
+   "fieldtype": "Data",
+   "label": "Layout Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cgjd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.plot_number",
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "label": "Plot Number",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "layout.mouza",
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Mouza",
+   "options": "Mouza",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "layout.mouza_name",
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "label": "Mouza Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_izvl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.layout",
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Layout",
+   "options": "Layout",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "layout.layout_name_in_eng",
+   "fieldname": "layout_name",
+   "fieldtype": "Data",
+   "label": "Layout Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "khasra",
+   "fieldtype": "Table MultiSelect",
+   "label": "Khasra",
+   "options": "Khasra Number Table",
+   "read_only": 1
+  },
+  {
+   "fieldname": "area_details_section",
+   "fieldtype": "Section Break",
+   "label": "Proposed Area Details"
+  },
+  {
+   "fieldname": "plot_area_sq_ft",
+   "fieldtype": "Float",
+   "label": "Plot Area (Sq. Ft.)",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "construction_area_sq_ft",
+   "fieldtype": "Float",
+   "label": "Construction Area (Sq. Ft.)",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lhci",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.plot_area",
+   "fieldname": "plot_area_sq_mtr",
+   "fieldtype": "Float",
+   "label": "Plot Area (Sq. Mtr.)",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fetch_from": "plot_id.built_up_area",
+   "fieldname": "construction_area_sq_mtr",
+   "fieldtype": "Float",
+   "label": "Construction Area (Sq. Mtr.)",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "owner_details_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Owner Details"
+  },
+  {
+   "fieldname": "column_break_tfhy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lubf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_omek",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "plot_id.mobile_number",
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_doav",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "depends_on": "eval:doc.plot_id",
+   "fieldname": "demand_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Demand Details"
+  },
+  {
+   "fieldname": "values_section",
+   "fieldtype": "Section Break",
+   "label": "Values"
+  },
+  {
+   "fieldname": "market_value",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Market Value",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rsrf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cts_sheet_no",
+   "fieldtype": "Int",
+   "label": "CTS Sheet No.",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_muwo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cts_no",
+   "fieldtype": "Int",
+   "label": "CTS No.",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pycp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "land_rate",
+   "fieldtype": "Currency",
+   "label": "Land Rate",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "sale_deed_date",
+   "fieldtype": "Date",
+   "label": "Sale Deed Date",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.market_value > 0;",
+   "fieldname": "section_break_ooqp",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Basic Rate"
+  },
+  {
+   "fieldname": "basic_rate",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Basic Rate",
+   "options": "Gunthewari Rate",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval: (doc.basic_rate && doc.market_value > 0);",
+   "fieldname": "section_break_mfyj",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "default": "0",
+   "fieldname": "regularization_charges",
+   "fieldtype": "Check",
+   "label": "Regularization Charges"
+  },
+  {
+   "fieldname": "column_break_bjcw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "building_charges",
+   "fieldtype": "Check",
+   "label": "Building Charges"
+  },
+  {
+   "fieldname": "column_break_jpma",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "mutation_charges",
+   "fieldtype": "Check",
+   "label": "Mutation Charges"
+  },
+  {
+   "fieldname": "column_break_hpow",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "merging_charges",
+   "fieldtype": "Check",
+   "label": "Merging Charges"
+  },
+  {
+   "depends_on": "eval:doc.plot_id",
+   "fieldname": "demand_conditions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Demand Conditions"
+  },
+  {
+   "fieldname": "conditions",
+   "fieldtype": "Table",
+   "label": "Conditions",
+   "options": "Demand Condition CT"
+  },
+  {
+   "fieldname": "add_selected_condition",
+   "fieldtype": "Button",
+   "label": "Add Selected Condition"
+  },
+  {
+   "fieldname": "selected_conditions",
+   "fieldtype": "Table",
+   "label": "Selected Conditions",
+   "options": "Demand Selected Condition CT"
+  },
+  {
+   "fieldname": "sale_deed_area_details_section",
+   "fieldtype": "Section Break",
+   "label": "Sale Deed Area Details"
+  },
+  {
+   "fieldname": "sale_deed_plot_area",
+   "fieldtype": "Float",
+   "label": "Plot Area",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rped",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sale_deed_construction_area",
+   "fieldtype": "Float",
+   "label": "Construction Area",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_rikt",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Particulars"
+  },
+  {
+   "depends_on": "eval: (doc.basic_rate && doc.market_value > 0);",
+   "fieldname": "section_break_uvrc",
+   "fieldtype": "Section Break",
+   "label": "Demand Amount"
+  },
+  {
+   "fieldname": "total_final_amount_1",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "1. Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "regularization_particulars",
+   "fieldtype": "Table",
+   "label": "Particulars",
+   "options": "Demand Calculation CT",
+   "read_only_depends_on": "eval:doc.regularization_charges == 0"
+  },
+  {
+   "fieldname": "building_particulars",
+   "fieldtype": "Table",
+   "label": "Particulars",
+   "options": "Demand Calculation CT",
+   "read_only_depends_on": "eval:doc.building_charges == 0"
+  },
+  {
+   "fieldname": "merging_particulars",
+   "fieldtype": "Table",
+   "label": "Particulars",
+   "options": "Demand Calculation CT",
+   "read_only_depends_on": "eval:doc.merging_charges == 0"
+  },
+  {
+   "fieldname": "mutation_particulars",
+   "fieldtype": "Table",
+   "label": "Particulars",
+   "options": "Demand Calculation CT",
+   "read_only_depends_on": "eval:doc.mutation_charges == 0"
+  },
+  {
+   "depends_on": "eval: (doc.basic_rate && doc.market_value > 0);",
+   "fieldname": "section_break_chsz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "charge_view_buttons",
+   "fieldtype": "HTML",
+   "label": "charge_view_buttons"
+  },
+  {
+   "fieldname": "section_break_lfyp",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "depends_on": "eval: (doc.basic_rate && doc.market_value > 0) && (doc.regularization_charges == 1 || doc.building_charges == 1 || doc.mutation_charges == 1 || doc.merging_charges == 1 || doc.separation_charges == 1)",
+   "fieldname": "calculate_demand",
+   "fieldtype": "Button",
+   "label": "Calculate Demand"
+  },
+  {
+   "fieldname": "column_break_rjwn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_2",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "2. Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_nngr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_3",
+   "fieldtype": "Currency",
+   "label": "3. Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_uzni",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_4",
+   "fieldtype": "Currency",
+   "label": "4. Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qohq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_5",
+   "fieldtype": "Currency",
+   "label": "5. Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_eiag",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_6",
+   "fieldtype": "Currency",
+   "label": "6. Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_cztq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_id",
+   "fieldtype": "Link",
+   "label": "Applicant ID",
+   "options": "GUN Application",
+   "read_only": 1
+  },
+  {
+   "fieldname": "conditions_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Conditions"
+  },
+  {
+   "fieldname": "section_break_adzd",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_piyj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cart",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pgyx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.__islocal && doc.total_final_amount_1 > 0",
+   "fieldname": "generate_demand",
+   "fieldtype": "Button",
+   "label": "Generate Demand"
+  },
+  {
+   "fieldname": "column_break_qfms",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_swim",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ayhj",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Data",
+   "label": "User"
+  },
+  {
+   "fieldname": "column_break_nhjy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "login_user_full_name",
+   "fieldtype": "Data",
+   "label": "login_user_full_name"
+  },
+  {
+   "fieldname": "column_break_euig",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_of_posting",
+   "fieldtype": "Date",
+   "label": "date_of_posting"
+  },
+  {
+   "fieldname": "column_break_xwrj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "time_of_posting",
+   "fieldtype": "Time",
+   "label": "time_of_posting"
+  },
+  {
+   "fieldname": "amount_1_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (1st Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_2_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (2nd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_3_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (3rd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_4_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (4th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_5_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (5th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_6_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (6th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pending_installment_amount",
+   "fieldtype": "Currency",
+   "label": "Pending Due Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pkba",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "basic_rate.basic_rate",
+   "fetch_if_empty": 1,
+   "fieldname": "basic_rate_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Basic Rate Name"
+  },
+  {
+   "fetch_from": "basic_rate.basic_rate_in_mar",
+   "fetch_if_empty": 1,
+   "fieldname": "basic_rate_in_mar",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Basic Rate in Mar"
+  },
+  {
+   "fieldname": "owner_details",
+   "fieldtype": "Table",
+   "label": "Owner Details",
+   "options": "Plot Owner CT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "new_owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "New Owner Details"
+  },
+  {
+   "depends_on": "eval:doc.mutation_charges == 1",
+   "fieldname": "new_owner_details",
+   "fieldtype": "Table",
+   "label": "New Owner Details",
+   "mandatory_depends_on": "eval:doc.mutation_charges == 1",
+   "options": "Plot Owner CT"
+  },
+  {
+   "fieldname": "blank_conditions",
+   "fieldtype": "Table",
+   "label": "Extra Conditions",
+   "options": "Blank Condition CT"
+  },
+  {
+   "fieldname": "column_break_dicy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "separation_charges",
+   "fieldtype": "Check",
+   "label": "Separation Charges"
+  },
+  {
+   "fieldname": "separation_particulars",
+   "fieldtype": "Table",
+   "label": "Particulars",
+   "options": "Demand Calculation CT",
+   "read_only_depends_on": "eval:doc.separation_charges == 0"
+  },
+  {
+   "fieldname": "column_break_wdfz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.mutation_charges == 1",
+   "fieldname": "mode_of_transfer",
+   "fieldtype": "Link",
+   "label": "Mode of Transfer",
+   "mandatory_depends_on": "eval:doc.mutation_charges == 1",
+   "options": "Mode of Plot Transfer"
+  },
+  {
+   "fieldname": "nbsp_column",
+   "fieldtype": "Column Break",
+   "label": "&nbsp;"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-22 12:10:27.269416",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Demand Generation",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "plot_id"
+}

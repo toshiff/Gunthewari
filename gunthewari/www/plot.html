@@ -1,0 +1,148 @@
+<style>
+	body {
+		font-family: Arial, Helvetica, sans-serif;
+		background: #f5f7fa;
+		padding: 15px;
+	}
+
+	.header {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 15px;
+		border-bottom: 2px solid #ccc;
+		padding-bottom: 10px;
+		margin-bottom: 20px;
+	}
+
+	.header-left img {
+		width: 70px;
+	}
+
+	.header-center {
+		text-align: center;
+	}
+
+	.title-main {
+		font-size: 20px;
+		font-weight: bold;
+		color: #000;
+	}
+
+	.sub-title {
+		font-size: 13px;
+		color: #444;
+	}
+
+	h2 {
+		text-align: center;
+		margin-bottom: 15px;
+	}
+
+	table {
+		border-collapse: collapse;
+		width: 400px;
+		margin: auto; /* ✅ table center */
+		background: #fff;
+	}
+
+	table td {
+		border: 1px solid #ccc;
+		padding: 8px;
+		font-size: 14px;
+	}
+
+	table td:first-child {
+		background: #f1f1f1;
+		font-weight: bold;
+		width: 45%;
+	}
+
+	.verified {
+		display: block;
+		text-align: center;
+		margin-top: 20px;
+		font-size: 16px;
+		font-weight: bold;
+		color: green;
+	}
+
+	.invalid {
+		text-align: center;
+		color: red;
+		font-size: 18px;
+		font-weight: bold;
+	}
+
+	@media (max-width: 600px) {
+		table {
+			width: 100%;
+		}
+
+		.verified {
+			width: 100%;
+		}
+	}
+</style>
+<div class="header">
+	<div class="header-left">
+		<img src="/assets/gunthewari/images/nitblacklogo.png" style="width: 80px" />
+	</div>
+
+	<div class="header-center">
+		<div class="title-main">Nagpur Improvement Trust</div>
+		<div class="sub-title">(Regularization of Unauthorised Construction/Plot/Layout)</div>
+	</div>
+</div>
+
+<h2>Plot Demand</h2>
+
+{% if plot %}
+
+<table border="1" style="border-collapse: collapse; width: 400px">
+	<tr>
+		<td><b>Demand Code</b></td>
+		<td>{{ demand_code }}</td>
+	</tr>
+	<tr>
+		<td><b>Plot ID</b></td>
+		<td>{{ plot.name }}</td>
+	</tr>
+	<tr>
+		<td><b>Name of Applicant / Owner</b></td>
+		<td>{{ plot.owner_details[0].owner_name if plot.owner_details else " " }}</td>
+	</tr>
+	<tr>
+		<td><b>Address</b></td>
+		<td>{{ plot.owner_details[0].address if plot.owner_details else " " }}</td>
+	</tr>
+	<tr>
+		<td><b>Application No</b></td>
+		<td>{{plot.applicant_id}}</td>
+	</tr>
+	<tr>
+		<td><b>Layout</b></td>
+		<td>{{layout.layout_name_in_eng}}</td>
+	</tr>
+	<tr>
+		<td><b>Mouza & Khasra</b></td>
+		<td>
+			{% if layout %} {{ layout.mouza or "" }} - {% for row in layout.khasra %} {{
+			row.khasra_number }}{% if not loop.last %}/ {% endif %} {% endfor %} {% endif %}
+		</td>
+	</tr>
+	<tr>
+		<td><b>Plot Number</b></td>
+		<td>{{ plot.plot_number }}</td>
+	</tr>
+</table>
+
+<br />
+
+<b class="verified">✔ Verified Record</b>
+
+{% else %}
+
+<h3>Invalid Demand Code</h3>
+
+{% endif %}

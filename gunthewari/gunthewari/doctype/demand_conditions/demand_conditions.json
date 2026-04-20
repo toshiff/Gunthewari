@@ -1,0 +1,81 @@
+{
+ "actions": [],
+ "autoname": "DC-.###",
+ "creation": "2026-01-29 11:29:57.918707",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "section_break_uejr",
+  "conditions_in_mar",
+  "column_break_yfkf",
+  "conditions_in_eng"
+ ],
+ "fields": [
+  {
+   "fieldname": "conditions_in_mar",
+   "fieldtype": "Small Text",
+   "label": "Conditions In Marathi"
+  },
+  {
+   "fieldname": "conditions_in_eng",
+   "fieldtype": "Small Text",
+   "label": "Conditions In English"
+  },
+  {
+   "fieldname": "column_break_yfkf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "section_break_uejr",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-30 16:14:55.820593",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Demand Conditions",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "conditions_in_mar"
+}

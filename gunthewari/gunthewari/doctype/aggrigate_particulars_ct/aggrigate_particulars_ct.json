@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-17 15:10:18.971615",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "particular_name",
+  "particulars",
+  "section_break_dliz",
+  "final_amount",
+  "column_break_mleq",
+  "final_amount_2",
+  "column_break_hmox",
+  "final_amount_3",
+  "column_break_xttm",
+  "final_amount_4",
+  "column_break_ztaw",
+  "final_amount_5",
+  "column_break_mwsu",
+  "final_amount_6"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "particular_name",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Particular Name"
+  },
+  {
+   "fieldname": "section_break_dliz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "final_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Amount"
+  },
+  {
+   "fieldname": "column_break_mleq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "final_amount_2",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Amount 2"
+  },
+  {
+   "fieldname": "column_break_hmox",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "final_amount_3",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Amount 3"
+  },
+  {
+   "fieldname": "column_break_xttm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "final_amount_4",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Amount 4"
+  },
+  {
+   "fieldname": "column_break_ztaw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "final_amount_5",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Amount 5"
+  },
+  {
+   "fieldname": "column_break_mwsu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "final_amount_6",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Amount 6"
+  },
+  {
+   "fieldname": "particulars",
+   "fieldtype": "Link",
+   "label": "Particulars",
+   "options": "Particulars"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-22 12:03:01.392674",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Aggrigate Particulars CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

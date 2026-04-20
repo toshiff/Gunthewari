@@ -1,0 +1,570 @@
+{
+ "actions": [],
+ "autoname": "DV-.#########",
+ "creation": "2026-02-04 10:55:42.622147",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "owner_details_section",
+  "column_break_cmpj",
+  "company",
+  "column_break_gfqf",
+  "mobile_number",
+  "section_break_louk",
+  "owner_details",
+  "section_break_rucx",
+  "mouza_name",
+  "mode_of_transfer",
+  "column_break_rbtj",
+  "khasra",
+  "column_break_ntlj",
+  "layout_name",
+  "column_break_wzxp",
+  "layout_number",
+  "column_break_tqtj",
+  "plot_number",
+  "column_break_nnee",
+  "plot_id",
+  "section_break_iyye",
+  "login_user_full_name",
+  "column_break_dvnc",
+  "demand_generation_id",
+  "column_break_ucpy",
+  "applicant_id",
+  "market_value",
+  "column_break_kpii",
+  "land_rate",
+  "column_break_fshu",
+  "cts_sheet_no",
+  "column_break_vesi",
+  "cts_no",
+  "section_break_kdfj",
+  "as_per_sale_deed_column",
+  "sale_deed_plot_area",
+  "sale_deed_construction_area",
+  "column_break_wamn",
+  "plot_area_sq_mtr",
+  "construction_area_sq_mtr",
+  "section_break_oyuq",
+  "regularization_charges",
+  "column_break_mact",
+  "building_charges",
+  "column_break_oere",
+  "mutation_charges",
+  "column_break_chtc",
+  "merging_charges",
+  "column_break_bmwg",
+  "separation_charges",
+  "particulars_section",
+  "demand_particulars",
+  "section_break_aitk",
+  "total_final_amount_1",
+  "amount_1_due_date",
+  "column_break_ghbv",
+  "total_final_amount_2",
+  "amount_2_due_date",
+  "column_break_uqoq",
+  "total_final_amount_3",
+  "amount_3_due_date",
+  "column_break_yrhe",
+  "total_final_amount_4",
+  "amount_4_due_date",
+  "column_break_wile",
+  "total_final_amount_5",
+  "amount_5_due_date",
+  "column_break_ajfu",
+  "total_final_amount_6",
+  "amount_6_due_date",
+  "section_break_sbac",
+  "selected_conditions",
+  "remarks_section",
+  "remarks_by_approvers",
+  "approval_attachment",
+  "section_break_cyoz",
+  "plot_id_barcode",
+  "column_break_secd",
+  "is_cancelled"
+ ],
+ "fields": [
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Plot ID",
+   "options": "Plot",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dvnc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "label": "Plot Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ucpy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_id",
+   "fieldtype": "Link",
+   "label": "Applicant ID",
+   "options": "GUN Application",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kpii",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "market_value",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Market Value",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_fshu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "land_rate",
+   "fieldtype": "Currency",
+   "label": "Land Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vesi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_aitk",
+   "fieldtype": "Section Break",
+   "label": "Demand Amount"
+  },
+  {
+   "fieldname": "total_final_amount_1",
+   "fieldtype": "Currency",
+   "label": "1. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ghbv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_2",
+   "fieldtype": "Currency",
+   "label": "2. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uqoq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_3",
+   "fieldtype": "Currency",
+   "label": "3. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_yrhe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_4",
+   "fieldtype": "Currency",
+   "label": "4. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wile",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_5",
+   "fieldtype": "Currency",
+   "label": "5. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ajfu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_final_amount_6",
+   "fieldtype": "Currency",
+   "label": "6. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_1_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (1st Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_2_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (2nd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_3_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (3rd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_4_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (4th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_5_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (5th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_6_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (6th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_iyye",
+   "fieldtype": "Section Break",
+   "label": "Plot Rates"
+  },
+  {
+   "fieldname": "layout_number",
+   "fieldtype": "Data",
+   "label": "Layout Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "layout_name",
+   "fieldtype": "Data",
+   "label": "Layout Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "label": "Mouza Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cmpj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_louk",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "section_break_rucx",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "column_break_rbtj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "khasra",
+   "fieldtype": "Table MultiSelect",
+   "label": "Khasra",
+   "options": "Khasra Number Table",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ntlj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wzxp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_tqtj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nnee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cts_sheet_no",
+   "fieldtype": "Int",
+   "label": "CTS Sheet No.",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cts_no",
+   "fieldtype": "Int",
+   "label": "CTS Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_kdfj",
+   "fieldtype": "Section Break",
+   "label": "Plot Area"
+  },
+  {
+   "fieldname": "sale_deed_plot_area",
+   "fieldtype": "Float",
+   "label": "Plot Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "construction_area_sq_mtr",
+   "fieldtype": "Float",
+   "label": "Construction Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wamn",
+   "fieldtype": "Column Break",
+   "label": "Proposed for Regularization"
+  },
+  {
+   "fieldname": "plot_area_sq_mtr",
+   "fieldtype": "Float",
+   "label": "Plot Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sale_deed_construction_area",
+   "fieldtype": "Float",
+   "label": "Construction Area",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_sbac",
+   "fieldtype": "Section Break",
+   "label": "Conditions"
+  },
+  {
+   "fieldname": "selected_conditions",
+   "fieldtype": "Table",
+   "label": "Conditions",
+   "options": "Demand Selected Condition CT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "login_user_full_name",
+   "fieldtype": "Data",
+   "label": "Demand Generated By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "owner_details_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Owner Details"
+  },
+  {
+   "fieldname": "as_per_sale_deed_column",
+   "fieldtype": "Column Break",
+   "label": "As Per Sale Deed"
+  },
+  {
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "mandatory_depends_on": "eval:!doc.__islocal"
+  },
+  {
+   "fieldname": "approval_attachment",
+   "fieldtype": "Table",
+   "label": "Approval Attachment",
+   "options": "Approval Workflow History"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gfqf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_cyoz",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "plot_id_barcode",
+   "fieldtype": "Barcode",
+   "label": "Barcode",
+   "read_only": 1
+  },
+  {
+   "fieldname": "owner_details",
+   "fieldtype": "Table",
+   "label": "Owner Details",
+   "options": "Plot Owner CT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "particulars_section",
+   "fieldtype": "Section Break",
+   "label": "Particulars"
+  },
+  {
+   "fieldname": "demand_particulars",
+   "fieldtype": "Table",
+   "label": "Demand Particulars",
+   "options": "Aggrigate Particulars CT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_oyuq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "regularization_charges",
+   "fieldtype": "Check",
+   "label": "Regularization Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mact",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "building_charges",
+   "fieldtype": "Check",
+   "label": "Building Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_oere",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "mutation_charges",
+   "fieldtype": "Check",
+   "label": "Mutation Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_chtc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "merging_charges",
+   "fieldtype": "Check",
+   "label": "Merging Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_generation_id",
+   "fieldtype": "Link",
+   "label": "Demand Generation ID",
+   "options": "Demand Generation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_secd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cancelled",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Cancelled"
+  },
+  {
+   "fieldname": "column_break_bmwg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "separation_charges",
+   "fieldtype": "Check",
+   "label": "Separation Charges",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.mutation_charges == 1",
+   "fieldname": "mode_of_transfer",
+   "fieldtype": "Link",
+   "label": "Mode of Transfer",
+   "options": "Mode of Plot Transfer",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-06 15:57:01.861807",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Demand Verification",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

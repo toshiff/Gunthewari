@@ -1,0 +1,291 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "L.######",
+ "creation": "2025-12-18 16:09:50.191264",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_system_generated",
+  "layout_number",
+  "layout_pdf",
+  "company",
+  "column_break_voxa",
+  "is_reserved",
+  "layout_name_in_eng",
+  "division",
+  "division_name",
+  "layout_department",
+  "column_break_tzws",
+  "is_regularized",
+  "layout_name_in_mar",
+  "mouza",
+  "mouza_name",
+  "layout_mouza_khasra",
+  "column_break_tyjw",
+  "juridiction",
+  "layout_area",
+  "khasra",
+  "regularization_date",
+  "column_break_etqg",
+  "enabled",
+  "layout_depth",
+  "total_no_of_plots",
+  "layout_address_section",
+  "layout_address_e",
+  "column_break_bpzx",
+  "layout_address_m",
+  "remarks_section",
+  "remarks",
+  "layout_reservation_section",
+  "layout_reservation",
+  "layout_owner_details_section",
+  "layout_owner"
+ ],
+ "fields": [
+  {
+   "fieldname": "layout_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Layout Number"
+  },
+  {
+   "fieldname": "layout_pdf",
+   "fieldtype": "Attach",
+   "label": "Layout PDF"
+  },
+  {
+   "depends_on": "eval:doc.is_regularized == 1",
+   "fieldname": "regularization_date",
+   "fieldtype": "Date",
+   "label": "Regularization Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_regularized",
+   "fieldtype": "Check",
+   "label": "Is Regularized"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_voxa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_name_in_eng",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Layout Name In English",
+   "reqd": 1
+  },
+  {
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "label": "Division",
+   "options": "Division"
+  },
+  {
+   "fetch_from": "division.division_name",
+   "fieldname": "division_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Division Name"
+  },
+  {
+   "fieldname": "layout_mouza_khasra",
+   "fieldtype": "Data",
+   "label": "Mouza Khasra",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tzws",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_name_in_mar",
+   "fieldtype": "Data",
+   "label": "Layout Name In Marathi"
+  },
+  {
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "label": "Mouza",
+   "options": "Mouza"
+  },
+  {
+   "fetch_from": "mouza.mouza_in_english",
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Mouza Name"
+  },
+  {
+   "fieldname": "column_break_tyjw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_area",
+   "fieldtype": "Float",
+   "label": "Layout Area"
+  },
+  {
+   "fieldname": "khasra",
+   "fieldtype": "Table MultiSelect",
+   "label": "Khasra",
+   "options": "Khasra Number Table"
+  },
+  {
+   "fieldname": "column_break_etqg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_depth",
+   "fieldtype": "Float",
+   "label": "Layout Depth"
+  },
+  {
+   "fieldname": "total_no_of_plots",
+   "fieldtype": "Int",
+   "label": "Total Number of Plots",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_reserved",
+   "fieldtype": "Check",
+   "label": "Is Reserved"
+  },
+  {
+   "fieldname": "layout_reservation_section",
+   "fieldtype": "Section Break",
+   "label": "Layout Reservation"
+  },
+  {
+   "fieldname": "layout_reservation",
+   "fieldtype": "Table",
+   "label": "Layout Reservation",
+   "options": "Plot Reservation CT",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "juridiction",
+   "fieldtype": "Check",
+   "label": "JURIDICTION"
+  },
+  {
+   "default": "1900",
+   "fieldname": "layout_department",
+   "fieldtype": "Select",
+   "label": "Layout Department",
+   "options": "1900\n572"
+  },
+  {
+   "fieldname": "layout_owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Layout Owner Details"
+  },
+  {
+   "fieldname": "layout_owner",
+   "fieldtype": "Table",
+   "label": "Layout Owner",
+   "options": "Layout Owner CT"
+  },
+  {
+   "fieldname": "layout_address_section",
+   "fieldtype": "Section Break",
+   "label": "Layout Address"
+  },
+  {
+   "fieldname": "layout_address_e",
+   "fieldtype": "Small Text",
+   "label": "LAYOUT_ADDRESS_E"
+  },
+  {
+   "fieldname": "column_break_bpzx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "layout_address_m",
+   "fieldtype": "Small Text",
+   "label": "LAYOUT_ADDRESS_M"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-17 11:50:52.990870",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Layout",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN Chairman",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "layout_name_in_eng"
+}

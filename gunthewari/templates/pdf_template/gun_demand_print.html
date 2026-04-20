@@ -1,0 +1,718 @@
+<style>
+    /* ADJUST THESE VALUES TO CHANGE FONT SIZES GLOBALLY */
+	:root {
+		--base-fs: 16px;      /* Base font size for body */
+		--base-lh: 1.1;       /* Increased from 1.0 */
+	}
+
+	@page {
+		size: Legal;
+		margin: 0.5in;
+	}
+
+	body {
+		font-family: "NotoSansDev", "Mangal", "Nirmala UI", "Kokila", "Arial", sans-serif;
+		font-size: var(--base-fs);
+		line-height: var(--base-lh);
+		color: #000000;
+		margin: 0;
+		padding: 0;
+		width: 100%;
+	}
+
+	.print-format {
+		position: relative;
+		width: 100%;
+		margin: 0 auto;
+		box-sizing: border-box;
+		word-wrap: break-word;
+		overflow-wrap: break-word;
+	}
+
+    /* Language-specific font settings */
+    .marathi {
+        font-family: 'Nirmala UI', 'Shivaji01', 'Lohit Devanagari', 'Kokila', 'Arial Unicode MS', sans-serif;
+        direction: ltr;
+    }
+
+    /* Header Styles */
+    .header-container {
+        margin-bottom: 30px;
+        border-bottom: 2px solid #000;
+        padding-bottom: 10px;
+    }
+
+    .header-table {
+        width: 100%;
+    }
+
+    /* Table Styles */
+    .table {
+        width: 100%;
+        margin-bottom: 0.5px;
+    }
+
+    .nit-title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 20pt;   /* NOT px */
+    line-height: 1.2;
+}
+
+    
+    .table-bordered {
+        border: 1px solid #000;
+    }
+
+    /* Utility Classes */
+    .left-align {
+        text-align: center;
+    }
+
+    .center-align {
+        text-align: center;
+    }
+
+    .right-align {
+        text-align: right;
+    }
+
+    .section {
+        margin-bottom: 10px;
+        page-break-inside: avoid;
+    }
+
+    .language-switcher {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 12px;
+    }
+
+    /* Responsive Styles for Mobile */
+    @media (max-width: 768px) {
+        .print-format {
+            padding: 3px;
+            font-size: 8px;
+        }
+        
+        .header-container h1 {
+            font-size: 10px !important;
+        }
+        
+        .header-container h2 {
+            font-size: 14px !important;
+        }
+        
+        .language-switcher {
+            position: relative;
+            top: 0;
+            right: 0;
+            text-align: right;
+            margin-bottom: 10px;
+        }
+    }
+
+    /* Print Styles */
+    @media print {
+        .print-format {
+            padding: 0;
+        }
+        
+        .section {
+            page-break-inside: avoid;
+        }
+        
+        .language-switcher {
+            display: none;
+        }
+        
+        /* Hide overflow in print */
+        div[style*="overflow-x: auto"] {
+            overflow-x: visible !important;
+        }
+        
+        /* Ensure tables don't break across pages */
+        table {
+            page-break-inside: auto;
+        }
+        
+        tr {
+            page-break-inside: avoid;
+            page-break-after: auto;
+        }
+        
+        td {
+            page-break-inside: avoid;
+            page-break-after: auto;
+        }
+        .draft-watermark {
+        position: fixed;
+        bottom: 10%;     /* Distance from bottom */
+        left: 10%;       /* Distance from left */
+        top: 20%;       /* Reset top */
+        opacity: 0.03;
+        transform: translate(-50%, -50%);
+    }
+        }
+   .dgc-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+
+}
+
+
+.table td, .table th {
+    font-size: 16px;
+    padding: 4px 6px;
+    line-height: 1.25;
+}
+
+/* ===== Important Information Section ===== */
+.info-note {
+    margin-top: 25px;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #000;
+}
+
+.info-note-title {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.info-note-row {
+    display: table;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.info-note-left,
+.info-note-right {
+    display: table-cell;
+    width: 50%;
+    vertical-align: top;
+}
+
+.info-note-left {
+    text-align: left;
+}
+
+.info-note-right {
+    text-align: right;
+}
+
+.remarks-label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+.terms-label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ===== Signature / Approval Section ===== */
+.signature-section {
+    font-size: 16px;
+    line-height: 1.4;
+    color: #000;
+}
+
+.signature-note {
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.signature-row {
+    display: table;
+    width: 100%;
+    padding-top: 40px;
+}
+
+.signature-cell {
+    display: table-cell;
+    width: 33.33%;
+    text-align: center;
+    vertical-align: top;
+}
+
+.signature-title {
+    font-weight: bold;
+}
+
+.signature-org {
+    margin-top: 2px;
+}
+
+.draft-watermark {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	width: 420px;
+	transform: translate(-50%, -50%);
+	opacity: 0.15;
+	z-index: 0;
+	pointer-events: none;
+}
+
+.qr-code-section {
+	text-align: left;
+	margin-top: 50px;
+}
+
+
+.qr-img {
+    width: 110px;
+    height: 110px;
+}
+
+.qr-label {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.qr-value {
+    font-size: 14px;
+}
+
+</style>
+
+<div class="print-format {{ 'marathi' if lang == 'mr' else '' }}">
+    <!-- Language Switcher (for preview only) -->
+    <div class="language-switcher">
+        <small>Language: {{ lang.upper() if lang else 'EN' }}</small>
+    </div>
+<img
+    class="draft-watermark"
+    src="/assets/gunthewari/images/nitwatermark.svg"
+  />
+
+    <!-- Header Section -->
+    <div class="header-container">
+        <table class="header-table">
+            <tr>
+                <td class="center-align" style="width: 100%">
+                    <div class="nit-title">
+                        {% if lang == 'mr' %}
+                            नागपूर सुधारणा ट्रस्ट
+                        {% else %}
+                            Nagpur Improvement Trust
+                        {% endif %}
+                    </div>
+                    <h2 style="margin: 5px 0 0 0; color: #000; font-size: 24px;">
+                        {% if lang == 'mr' %}
+                            तपासणी अहवाल
+                        {% else %}
+                            Scrutiny Report
+                        {% endif %}
+                    </h2>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Personal Information Table -->
+    <div class="section" style="margin-top: 30px;">
+        <table class="table table-bordered" style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <td style="width: 30%; padding: 8px; border: 1px solid #000; background-color: #f5f5f5;">
+                    <strong>
+                        {% if lang == 'mr' %}
+                            व्यक्तीचे नाव
+                        {% else %}
+                            Name of Individual
+                        {% endif %}
+                    </strong>
+                </td>
+                <td style="width: 70%; padding: 8px; border: 1px solid #000;">
+                    {% if data.owner_details %}
+                        {% for o in data.owner_details %}
+                            {% if o.enabled %}
+                                {{ o.owner_name }}{% if not loop.last %}, {% endif %}
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
+                </td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5;">
+                    <strong>
+                        {% if lang == 'mr' %}
+                            प्लॉट क्रमांक
+                        {% else %}
+                            Plot Number
+                        {% endif %}
+                    </strong>
+                </td>
+                <td style="padding: 8px; border: 1px solid #000;">{{ data.plot_number or '0' }}</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5;">
+                    <strong>
+                        {% if lang == 'mr' %}
+                            डी.पी. नुसार वापर
+                        {% else %}
+                            User as per D.P.
+                        {% endif %}
+                    </strong>
+                </td>
+                <td style="padding: 8px; border: 1px solid #000;">{{ user_as_per_dp or 'Residential' }}</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5;">
+                    <strong>
+                        {% if lang == 'mr' %}
+                            लेआउट माहिती
+                        {% else %}
+                            Layout Information
+                        {% endif %}
+                    </strong>
+                </td>
+                <td style="padding: 8px; border: 1px solid #000;">{{ data.layout_name or '' }}</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5;">
+                    <strong>
+                        {% if lang == 'mr' %}
+                            लेआउट क्रमांक आणि मौजा आणि खसरा
+                        {% else %}
+                            Layout Number & Mouza & Khasra
+                        {% endif %}
+                    </strong>
+                </td>
+                <td style="padding: 8px; border: 1px solid #000;">{{ (data.layout_number or '0') ~ ' / ' ~ (data.mouza_name or '') }}</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Plot Details Table -->
+    <div class="section" style="margin-top: 20px;">
+        <table class="table table-bordered" style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: left;">
+                        {% if lang == 'mr' %}
+                            तपशील
+                        {% else %}
+                            Particulars
+                        {% endif %}
+                    </th>
+                    <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                        {% if lang == 'mr' %}
+                            प्लॉट क्षेत्र
+                        {% else %}
+                            Plot Area
+                        {% endif %}
+                    </th>
+                    <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                        {% if lang == 'mr' %}
+                            बांधकाम क्षेत्र
+                        {% else %}
+                            Construction Area
+                        {% endif %}
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding: 8px; border: 1px solid #000;">
+                        <strong>
+                            {% if lang == 'mr' %}
+                                विक्रीदस्तऐवजानुसार
+                            {% else %}
+                                As per Sale Deed
+                            {% endif %}
+                        </strong>
+                    </td>
+                    <td style="padding: 8px; border: 1px solid #000; text-align: center;">{{ data.sale_deed_plot_area or '0' }}</td>
+                    <td style="padding: 8px; border: 1px solid #000; text-align: center;">{{ data.sale_deed_construction_area or '0' }}</td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border: 1px solid #000;">
+                        <strong>
+                            {% if lang == 'mr' %}
+                                नियमीकरणासाठी प्रस्तावित
+                            {% else %}
+                                Proposed for Regularization
+                            {% endif %}
+                        </strong>
+                    </td>
+                    <td style="padding: 8px; border: 1px solid #000; text-align: center;">{{ data.plot_area_sq_mtr or '0' }}</td>
+                    <td style="padding: 8px; border: 1px solid #000; text-align: center;">{{ data.construction_area_sq_mtr or '0' }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- CTS Details Table -->
+    <div class="section" style="margin-top: 20px;">
+        <table class="table table-bordered" style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                        {% if lang == 'mr' %}
+                            सीटीएस पत्र क्रमांक
+                        {% else %}
+                            CTS Sheet No
+                        {% endif %}
+                    </th>
+                    <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                        {% if lang == 'mr' %}
+                            सीटीएस क्रमांक
+                        {% else %}
+                            CTS Number
+                        {% endif %}
+                    </th>
+                    <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                        {% if lang == 'mr' %}
+                            जमीन दर
+                        {% else %}
+                            Land Rate
+                        {% endif %}
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding: 8px; border: 1px solid #000; text-align: center;">{{ data.cts_sheet_no or '0' }}</td>
+                    <td style="padding: 8px; border: 1px solid #000; text-align: center;">{{ data.cts_no or '0' }}</td>
+                    <td style="padding: 8px; border: 1px solid #000; text-align: center;">{{ data.land_rate or '0' }}</td>
+                
+                </tr>
+            </tbody>
+        </table>
+        
+
+
+    </div>
+
+    <!-- Regularization Charges Table -->
+    <div class="section" style="margin-top: 20px;">
+        <table class="table table-bordered" style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                            {% if lang == 'mr' %}
+                                अनु. क्र.
+                            {% else %}
+                                Sr. No.
+                            {% endif %}
+                        </th>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: left;">
+                            {% if lang == 'mr' %}
+                                वसुली हेड
+                            {% else %}
+                                Recovery Head
+                            {% endif %}
+                        </th>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                            {% if lang == 'mr' %}
+                                1. रक्कम (रु.)
+                            {% else %}
+                                1. Amount (Rs.)
+                            {% endif %}
+                        </th>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                            {% if lang == 'mr' %}
+                                2. रक्कम (रु.)
+                            {% else %}
+                                2. Amount (Rs.)
+                            {% endif %}
+                        </th>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                            {% if lang == 'mr' %}
+                                3. रक्कम (रु.)
+                            {% else %}
+                                3. Amount (Rs.)
+                            {% endif %}
+                        </th>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                            {% if lang == 'mr' %}
+                                4. रक्कम (रु.)
+                            {% else %}
+                                4. Amount (Rs.)
+                            {% endif %}
+                        </th>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                            {% if lang == 'mr' %}
+                                5. रक्कम (रु.)
+                            {% else %}
+                                5. Amount (Rs.)
+                            {% endif %}
+                        </th>
+                        <th style="padding: 8px; border: 1px solid #000; background-color: #f5f5f5; text-align: center;">
+                            {% if lang == 'mr' %}
+                                6. रक्कम (रु.)
+                            {% else %}
+                                6. Amount (Rs.)
+                            {% endif %}
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for charge in charge_rows %}
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: center;">
+                            {{ loop.index }}.
+                        </td>
+                        <td style="padding: 8px; border: 1px solid #000;">
+                            {% if lang == 'mr' %}
+                                {{ charge.particular_name or '' }}
+                            {% else %}
+                                {{ charge.particular_name or '' }}
+                            {% endif %}
+                        </td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ charge.final_amount or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ charge.final_amount_2 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ charge.final_amount_3 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ charge.final_amount_4 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ charge.final_amount_5 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ charge.final_amount_6 or 0 }}</td>
+                    </tr>
+                    {% endfor %}
+
+                    <!-- TOTAL ROW -->
+                    <tr style="background-color: #e0e0e0; font-weight: bold;">
+                        <td colspan="2" style="padding: 8px; border: 1px solid #000; text-align: right;">
+                            {% if lang == 'mr' %} एकूण {% else %} Total {% endif %}
+                        </td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ data.total_final_amount_1 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ data.total_final_amount_2 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ data.total_final_amount_3 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ data.total_final_amount_4 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ data.total_final_amount_5 or 0 }}</td>
+                        <td style="padding: 8px; border: 1px solid #000; text-align: right;">{{ data.total_final_amount_6 or 0 }}</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
+<div class="info-note">
+    
+    <div class="info-note-title">
+        {% if lang == 'mr' %}
+            प्लॉट / लेआउट मंजुरीसंबंधी महत्त्वाची माहिती :
+        {% else %}
+            Important Information About Sanction of Plot / Layout :
+        {% endif %}        
+    </div>
+
+    <div class="info-note-row">
+        <div class="info-note-left">
+            {% if lang == 'mr' %}
+                नवीनतम विक्री दस्त नोंदणी दिनांक :
+            {% else %}
+                Date of Latest Sale Deed : {{ data.sale_deed_date or '' }}
+            {% endif %}
+        </div>
+        <div class="info-note-right">
+            {% if lang == 'mr' %}
+                लेआउट मंजुरी दिनांक
+            {% else %}
+                Approval Date of Layout
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="remarks-label">
+        <strong>Remarks :</strong>
+    </div>
+
+    <div style="margin-top: 5px;">
+        {% if remarks_list %}
+            <ul style="margin: 0; padding-left: 18px;">
+                {% for remark in remarks_list %}
+                    <li style="margin-bottom: 4px;">{{ remark }}</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            -
+        {% endif %}
+        {% if extra_conditions %}
+            <ul style="margin: 0; padding-left: 18px;">
+                {% for remark in extra_conditions %}
+                    <li style="margin-bottom: 4px;">{{ remark }}</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            -
+        {% endif %}
+    </div>
+    </div>
+</div>
+<div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #000;">
+
+<div class="section signature-section">
+
+    <div class="signature-note">
+        {% if lang == 'mr' %}
+            मागणी नोट व ऑफर लेटर तयार करण्यासाठी तपासणी पत्रक
+            स्वाक्षरीसाठी सादर करण्यात येत आहे.
+        {% else %}
+            Thus, the Scrutiny Sheet submitted for signatures please,
+            for the generation of Demand Note &amp; Offer Letter
+        {% endif %}
+    </div>
+
+    <div class="signature-row">
+
+        <div class="signature-cell">
+            <div class="signature-title">
+                {% if lang == 'mr' %} सी.ई.ए {% else %} C.E.A {% endif %}
+            </div>
+            <div class="signature-org">
+                {% if lang == 'mr' %} नागपूर सुधारणा ट्रस्ट {% else %} Nagpur Improvement Trust {% endif %}
+            </div>
+        </div>
+
+        <div class="signature-cell">
+            <div class="signature-title">
+                {% if lang == 'mr' %} जे.ई. / एस.ई. / ए.ई.-२ {% else %} J.E / S.E / AEII {% endif %}
+            </div>
+            <div class="signature-org">
+                {% if lang == 'mr' %} नागपूर सुधारणा ट्रस्ट {% else %} Nagpur Improvement Trust {% endif %}
+            </div>
+        </div>
+        <div class="signature-cell">
+            <div class="signature-title">
+                {% if lang == 'mr' %} कार्यकारी अभियंता {% else %} Executive Engineer {% endif %}
+            </div>
+            <div class="signature-org">{% if lang == 'mr' %}
+                            नागपूर सुधारणा ट्रस्ट
+                        {% else %}
+                            Nagpur Improvement Trust
+                        {% endif %}</div>
+        </div>
+
+    </div>
+
+</div>
+</div>
+<div class="qr-code-section">
+
+    <img
+        src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&data={{ frappe.utils.get_url() }}/demand-generation/{{ data.name }}"
+        class="qr-img"
+    />
+
+   
+        <!-- <div class="qr-label">
+            {% if lang == 'mr' %}
+                मागणी निर्मिती संकेतांक
+            {% else %}
+                Demand Generation Code
+            {% endif %}
+        </div> -->
+
+        <div class="qr-value">
+            {{ data.name }}
+        </div>
+    
+
+</div>
+
+
+</div>

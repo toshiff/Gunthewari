@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "creation": "2026-01-23 12:02:10.336554",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ogyp",
+  "company",
+  "column_break_wadv",
+  "from_date",
+  "column_break_kpbs",
+  "to_date",
+  "plot_number",
+  "column_break_taib",
+  "applicants",
+  "plot_details_section",
+  "get_details",
+  "plot_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Organization",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "applicants",
+   "fieldtype": "Table MultiSelect",
+   "label": "Applicants",
+   "options": "GUN Applicant CT"
+  },
+  {
+   "fieldname": "section_break_ogyp",
+   "fieldtype": "Section Break",
+   "label": "Search Filter"
+  },
+  {
+   "fieldname": "column_break_wadv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kpbs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_taib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_details_section",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "fieldname": "plot_details",
+   "fieldtype": "Table",
+   "label": "Plot Details",
+   "options": "Plot Number CT"
+  },
+  {
+   "fieldname": "get_details",
+   "fieldtype": "Button",
+   "label": "Get Details"
+  },
+  {
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Plot Number"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-02-18 12:47:54.256093",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot Generation Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "GUN Clerk",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

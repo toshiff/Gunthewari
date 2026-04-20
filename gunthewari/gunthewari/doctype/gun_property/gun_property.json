@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "autoname": "GUNP-.YY.-.#########",
+ "creation": "2026-01-08 10:56:55.892026",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "property_details_section",
+  "application_id",
+  "plot_id",
+  "is_built_up",
+  "column_break_fzit",
+  "plot_number",
+  "sale_deed_date",
+  "is_court_case",
+  "column_break_wbyj",
+  "plot_area",
+  "trans_date",
+  "is_system_generated",
+  "column_break_hory",
+  "built_up_area",
+  "status",
+  "is_reserved",
+  "db_app_id",
+  "section_break_houj",
+  "remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "APPLICATION ID",
+   "options": "GUN Application"
+  },
+  {
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "PLOT NUMBER"
+  },
+  {
+   "fieldname": "plot_area",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "PLOT AREA"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_built_up",
+   "fieldtype": "Check",
+   "label": "IS BUILT UP"
+  },
+  {
+   "fieldname": "built_up_area",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "BUILT UP AREA"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_court_case",
+   "fieldtype": "Check",
+   "label": "IS COURT CASE"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "REMARK"
+  },
+  {
+   "default": "0",
+   "fieldname": "status",
+   "fieldtype": "Check",
+   "label": "STATUS"
+  },
+  {
+   "fieldname": "trans_date",
+   "fieldtype": "Date",
+   "label": "TRANS DATE"
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "PLOT ID",
+   "options": "Plot"
+  },
+  {
+   "fieldname": "column_break_fzit",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sale_deed_date",
+   "fieldtype": "Date",
+   "label": "SALE DEED DATE"
+  },
+  {
+   "fieldname": "column_break_wbyj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hory",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_houj",
+   "fieldtype": "Section Break",
+   "label": "Property Remarks"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_details_section",
+   "fieldtype": "Section Break",
+   "label": "Property Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_reserved",
+   "fieldtype": "Check",
+   "label": "is_reserved"
+  },
+  {
+   "fieldname": "db_app_id",
+   "fieldtype": "Int",
+   "label": "DB APP ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-15 14:51:44.230516",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "GUN Property",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

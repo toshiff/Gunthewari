@@ -1,0 +1,621 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "YY.##########",
+ "creation": "2025-12-18 13:05:55.915122",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "plot_details_section",
+  "enabled",
+  "is_corner",
+  "layout",
+  "applicant_id",
+  "layout_name",
+  "diagram_file",
+  "is_applicable",
+  "column_break_iydk",
+  "is_regularized",
+  "is_merged",
+  "plot_number",
+  "regularization_letter",
+  "plot_type",
+  "division",
+  "column_break_axrp",
+  "is_reserved",
+  "initial_deposit",
+  "plot_area",
+  "company",
+  "mouza",
+  "regularization_date",
+  "column_break_lnrw",
+  "is_system_generated",
+  "mutation",
+  "status",
+  "built_up_area",
+  "initial_deposit_amount",
+  "owner_details_section",
+  "mobile_number",
+  "column_break_mfai",
+  "column_break_mbso",
+  "column_break_naxc",
+  "section_break_zqgp",
+  "owner_details",
+  "sale_deed_section",
+  "sale_deed_date",
+  "column_break_othe",
+  "sale_deed_plot_area",
+  "column_break_rwfa",
+  "sale_deed_construction_area",
+  "column_break_hsnn",
+  "section_break_lvis",
+  "plot_reservation",
+  "memo_section",
+  "plot_memo",
+  "remarks_section",
+  "remarks",
+  "plot_dimension_section",
+  "plot_side_ab",
+  "plot_side_ga",
+  "plot_side_gh",
+  "column_break_mlrr",
+  "plot_side_bc",
+  "plot_side_ha",
+  "column_break_pebh",
+  "plot_side_ca",
+  "plot_side_cd",
+  "column_break_denr",
+  "plot_side_da",
+  "plot_side_de",
+  "column_break_fxrf",
+  "plot_side_ea",
+  "plot_side_ef",
+  "column_break_sncc",
+  "plot_side_fa",
+  "plot_side_fg",
+  "section_break_izld",
+  "north_left",
+  "column_break_irfv",
+  "north_right",
+  "column_break_echq",
+  "north_down",
+  "column_break_xzbj",
+  "north_up",
+  "section_break_ktge",
+  "number_of_corners",
+  "tangent_area",
+  "column_break_zvsw",
+  "deduct_area_road_widening",
+  "column_break_gqfz",
+  "deduct_area_for",
+  "column_break_kczl",
+  "road_width"
+ ],
+ "fields": [
+  {
+   "fetch_from": "applicant_id.layout",
+   "fetch_if_empty": 1,
+   "fieldname": "layout",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Layout",
+   "options": "Layout"
+  },
+  {
+   "fieldname": "column_break_iydk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Plot Number"
+  },
+  {
+   "fieldname": "column_break_axrp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plot_area",
+   "fieldtype": "Float",
+   "label": "Plot Area"
+  },
+  {
+   "fieldname": "column_break_lnrw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "layout.layout_name_in_eng",
+   "fetch_if_empty": 1,
+   "fieldname": "layout_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Layout Name"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated",
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_reserved",
+   "fieldtype": "Check",
+   "label": "Is Reserved",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_lvis",
+   "fieldtype": "Section Break",
+   "label": "Plot Reservation"
+  },
+  {
+   "fieldname": "plot_reservation",
+   "fieldtype": "Table",
+   "label": "Plot Reservation",
+   "options": "Plot Reservation CT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "applicant_id",
+   "fieldtype": "Link",
+   "label": "Applicant ID",
+   "options": "GUN Application"
+  },
+  {
+   "fieldname": "memo_section",
+   "fieldtype": "Section Break",
+   "label": "Memo"
+  },
+  {
+   "fieldname": "plot_memo",
+   "fieldtype": "Table",
+   "label": "Plot Memo",
+   "options": "Plot Memo CT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sale_deed_section",
+   "fieldtype": "Section Break",
+   "label": "Sale Deed Details"
+  },
+  {
+   "fieldname": "sale_deed_date",
+   "fieldtype": "Date",
+   "label": "Sale Deed Date"
+  },
+  {
+   "fieldname": "column_break_othe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sale_deed_plot_area",
+   "fieldtype": "Float",
+   "label": "Sale Deed Plot Area"
+  },
+  {
+   "fieldname": "column_break_rwfa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hsnn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sale_deed_construction_area",
+   "fieldtype": "Float",
+   "label": "Sale Deed Construction Area"
+  },
+  {
+   "fieldname": "built_up_area",
+   "fieldtype": "Float",
+   "label": "Built Up Area"
+  },
+  {
+   "fieldname": "owner_details_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Owner Details",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mfai",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mbso",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_naxc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "applicant_id.mobile_no",
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "section_break_zqgp",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "plot_details_section",
+   "fieldtype": "Section Break",
+   "label": "Plot Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_regularized",
+   "fieldtype": "Check",
+   "label": "Is Regularized"
+  },
+  {
+   "fieldname": "regularization_letter",
+   "fieldtype": "Attach",
+   "label": "Regularization Letter"
+  },
+  {
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_corner",
+   "fieldtype": "Check",
+   "label": "Is Corner"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_merged",
+   "fieldtype": "Check",
+   "label": "Is Merged"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company"
+  },
+  {
+   "default": "0",
+   "fieldname": "initial_deposit",
+   "fieldtype": "Check",
+   "label": "Initial Deposit",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "status",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "initial_deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Initial Deposit Amount"
+  },
+  {
+   "fieldname": "diagram_file",
+   "fieldtype": "Attach",
+   "label": "Plot Diagram"
+  },
+  {
+   "fieldname": "owner_details",
+   "fieldtype": "Table",
+   "label": "Owner Details",
+   "options": "Plot Owner CT",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "mutation",
+   "fieldtype": "Check",
+   "label": "Mutation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "plot_type",
+   "fieldtype": "Select",
+   "label": "Plot Type",
+   "options": "Agriculture\nIndustrial\nResidential\nCommercial"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners > 1",
+   "fieldname": "plot_dimension_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Plot Dimension"
+  },
+  {
+   "fieldname": "column_break_mlrr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pebh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_denr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fxrf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_sncc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ktge",
+   "fieldtype": "Section Break",
+   "label": "Plot Structure"
+  },
+  {
+   "fieldname": "deduct_area_for",
+   "fieldtype": "Data",
+   "label": "Deduct Area For"
+  },
+  {
+   "fieldname": "column_break_zvsw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "deduct_area_road_widening",
+   "fieldtype": "Float",
+   "label": "Deduct Area Under Road Widening ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gqfz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "number_of_corners",
+   "fieldtype": "Int",
+   "label": "Number Of Corners",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_izld",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Plot Direction"
+  },
+  {
+   "default": "0",
+   "fieldname": "north_left",
+   "fieldtype": "Check",
+   "label": "North Left",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_irfv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "north_right",
+   "fieldtype": "Check",
+   "label": "North Right",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_echq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "north_down",
+   "fieldtype": "Check",
+   "label": "North Down",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xzbj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "north_up",
+   "fieldtype": "Check",
+   "label": "North Up",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kczl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "road_width",
+   "fieldtype": "Float",
+   "label": "Road Width"
+  },
+  {
+   "fieldname": "tangent_area",
+   "fieldtype": "Float",
+   "label": "Tangent Area"
+  },
+  {
+   "fetch_from": "layout.mouza",
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "label": "Mouza",
+   "options": "Mouza"
+  },
+  {
+   "fieldname": "is_applicable",
+   "fieldtype": "Select",
+   "label": "Is Applicable",
+   "options": "\nYes\nNo"
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 1",
+   "fieldname": "plot_side_ab",
+   "fieldtype": "Float",
+   "label": "Side AB",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 7",
+   "fieldname": "plot_side_ga",
+   "fieldtype": "Float",
+   "label": "Side GA",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 8",
+   "fieldname": "plot_side_gh",
+   "fieldtype": "Float",
+   "label": "Side GH",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 2",
+   "fieldname": "plot_side_bc",
+   "fieldtype": "Float",
+   "label": "Side BC",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 8",
+   "fieldname": "plot_side_ha",
+   "fieldtype": "Float",
+   "label": "Side HA",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 3",
+   "fieldname": "plot_side_ca",
+   "fieldtype": "Float",
+   "label": "Side CA",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 4",
+   "fieldname": "plot_side_cd",
+   "fieldtype": "Float",
+   "label": "Side CD",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 4",
+   "fieldname": "plot_side_da",
+   "fieldtype": "Float",
+   "label": "Side DA",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners > 4",
+   "fieldname": "plot_side_de",
+   "fieldtype": "Float",
+   "label": "Side DE",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 5",
+   "fieldname": "plot_side_ea",
+   "fieldtype": "Float",
+   "label": "Side EA",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners > 5",
+   "fieldname": "plot_side_ef",
+   "fieldtype": "Float",
+   "label": "Side EF",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners == 6",
+   "fieldname": "plot_side_fa",
+   "fieldtype": "Float",
+   "label": "Side FA",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.number_of_corners >= 7",
+   "fieldname": "plot_side_fg",
+   "fieldtype": "Float",
+   "label": "Side FG",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "mouza.division",
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "label": "Division",
+   "options": "Division"
+  },
+  {
+   "fieldname": "regularization_date",
+   "fieldtype": "Date",
+   "label": "Regularization Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-17 17:23:42.350196",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN Chairman",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN GM",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "plot_number"
+}

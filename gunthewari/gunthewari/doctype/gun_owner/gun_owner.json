@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "autoname": "GUNO-.YY.-.#########",
+ "creation": "2026-01-08 11:22:03.136292",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "owner_details_section",
+  "property_id",
+  "application_id",
+  "column_break_ayyx",
+  "f_name",
+  "trans_date",
+  "column_break_otjx",
+  "m_name",
+  "is_system_generated",
+  "column_break_xvje",
+  "sur_name",
+  "status",
+  "db_app_id",
+  "owner_address_section",
+  "address"
+ ],
+ "fields": [
+  {
+   "fieldname": "owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Owner Details"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "label": "PROPERTY_ID"
+  },
+  {
+   "default": "0",
+   "fieldname": "status",
+   "fieldtype": "Check",
+   "label": "STATUS"
+  },
+  {
+   "fieldname": "column_break_ayyx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "f_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "F_NAME"
+  },
+  {
+   "fieldname": "column_break_otjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "m_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "M_NAME"
+  },
+  {
+   "fieldname": "column_break_xvje",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sur_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "SUR_NAME"
+  },
+  {
+   "fieldname": "trans_date",
+   "fieldtype": "Date",
+   "label": "TRANS_DATE"
+  },
+  {
+   "fieldname": "owner_address_section",
+   "fieldtype": "Section Break",
+   "label": "Owner Address"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "ADDRESS"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "label": " APPLICATION ID ",
+   "options": "GUN Application"
+  },
+  {
+   "fieldname": "db_app_id",
+   "fieldtype": "Int",
+   "label": "DB APP ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-15 14:51:59.972808",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "GUN Owner",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

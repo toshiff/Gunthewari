@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "autoname": "field:mouza",
+ "creation": "2026-03-22 11:09:21.965855",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "mouza_name",
+  "column_break_tsmt",
+  "mouza",
+  "section_break_ocys",
+  "particulars_head",
+  "section_break_lrjw",
+  "cash_account",
+  "column_break_ltxu",
+  "card_account",
+  "column_break_zmpd",
+  "netbanking_account",
+  "column_break_hwjw",
+  "initial_deposit_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company"
+  },
+  {
+   "fieldname": "mouza",
+   "fieldtype": "Link",
+   "label": "Mouza",
+   "options": "Mouza",
+   "unique": 1
+  },
+  {
+   "fieldname": "cash_account",
+   "fieldtype": "Link",
+   "label": "Cash Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "netbanking_account",
+   "fieldtype": "Link",
+   "label": "NetBanking Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "card_account",
+   "fieldtype": "Link",
+   "label": "Card Account",
+   "options": "Account"
+  },
+  {
+   "fetch_from": "mouza.mouza_in_english",
+   "fieldname": "mouza_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Mouza Name"
+  },
+  {
+   "fieldname": "column_break_tsmt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ocys",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "particulars_head",
+   "fieldtype": "Table",
+   "label": "Particulars Head",
+   "options": "Accounting Head CT"
+  },
+  {
+   "fieldname": "section_break_lrjw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ltxu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zmpd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hwjw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "initial_deposit_account",
+   "fieldtype": "Link",
+   "label": "Initial Deposit Account",
+   "options": "Account"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-23 10:06:56.326271",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Accounting Configuration",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "mouza_name"
+}

@@ -1,0 +1,371 @@
+<style>
+	@page {
+		size: legal;
+		margin: 0.5in;
+	}
+
+	body {
+		position: relative;
+		font-size: 16px;
+		margin: 0;
+		padding: 0;
+		width: 100%;
+	}
+
+	.print-format {
+		font-family: Arial, sans-serif;
+		font-size: 16px;
+		color: #000;
+		width: 100%;
+		margin: 0 auto;
+		box-sizing: border-box;
+	}
+
+
+	/* WATERMARK */
+	.draft-watermark {
+		position: fixed;
+		top: 50%;
+		left: 50%;
+		width: 380px;
+		transform: translate(-50%, -50%);
+		opacity: 0.08;
+		z-index: 0;
+	}
+
+	/* HEADER ENHANCED */
+	.header {
+		display: table;
+		width: 100%;
+		border-bottom: 2px solid #000;
+		padding-bottom: 8px;
+		margin-bottom: 14px;
+	}
+
+	.header-left {
+		display: table-cell;
+		width: 120px;
+		vertical-align: middle;
+	}
+
+	.header-left img {
+		width: 120px; 
+		height: auto;
+	}
+
+	.header-center {
+		display: table-cell;
+		text-align: center;
+		vertical-align: middle;
+	}
+
+	.title-main {
+		font-size: 24px;
+		font-weight: bold;
+		letter-spacing: 0.2px;
+	}
+
+	.sub-title {
+		font-size: 16px;
+		color: #555;
+	}
+
+	/* TABLE ENHANCED */
+	.section-title {
+		margin-top: 18px;
+		font-weight: 700;
+		font-size: 16px;
+		padding-bottom: 5px;
+	}
+
+	table {
+		width: 100%;
+		border-collapse: collapse;
+		margin-top: 6px;
+	}
+
+	td {
+		padding: 6px 8px;
+		border: 1px solid #000;
+		font-size: 16px;
+		white-space: nowrap;
+	}
+
+	td:first-child {
+		width: 30%;
+		font-weight: 600;
+		background: #f8f8f8;
+	}
+
+	/* NO BORDER TABLE */
+	.no-border-table {
+		font-size: 16px;
+		width: 100%;
+		border-collapse: collapse;
+		margin-top: 10px;
+		margin-left: 10px;
+	}
+
+	.no-border-table td {
+		border: none !important;
+		padding: 6px 4px;
+		vertical-align: top;
+	}
+
+	/* LABEL + VALUE */
+	.no-border-table .label {
+		width: 40%;
+		font-weight: bold;
+		background: transparent;
+	}
+
+	.no-border-table .value {
+		width: 60%;
+		border-bottom: 1px dotted #000; 
+		padding-bottom: 2px;
+	}
+	.sub-heading{
+		text-align: center;
+		font-size: 20px;
+		font-weight: bold;
+	}
+	.custom-table {
+	    width: 100%;
+	    border-collapse: collapse;
+	    table-layout: fixed; /* important for wrapping */
+	    margin-top: 10px;
+	}
+
+	/* All cells */
+	.custom-table th,
+	.custom-table td {
+	    border: 1px solid #000;
+	    padding: 6px 8px;
+	    font-size: 16px;
+	    vertical-align: middle;
+	    white-space: normal;       
+	    word-break: break-word;    
+	}
+
+	/* Header styling */
+	.custom-table th {
+	    text-align: center;
+	    font-weight: bold;
+	    background-color: #f2f2f2;
+	}
+
+	/* First column (text column) */
+	.custom-table th:nth-child(1),
+	.custom-table td:nth-child(1) {
+	    width: 30%;
+	    text-align: left;
+	}
+
+	/* Other columns (numeric columns) */
+	.custom-table th:nth-child(n+2),
+	.custom-table td:nth-child(n+2) {
+	    width: 17.5%;
+	}
+
+	/* Right align numbers */
+	.custom-table td:nth-child(n+2) {
+	    text-align: right;
+	}
+
+	/* Header should stay center */
+	.custom-table th:nth-child(n+2) {
+	    text-align: center;
+	}
+
+	/* Total row styling */
+	.custom-table tr:last-child td {
+	    font-weight: bold;
+	    border-top: 2px solid #000;
+	    background-color: #fafafa;
+	}
+</style>
+
+<body>
+	<img class="draft-watermark" src="/assets/gunthewari/images/nitwatermark.svg" />
+
+	<div class="print-format">
+		<!-- HEADER -->
+		<div class="header">
+			<div class="header-left">
+				<img src="/assets/gunthewari/images/nitblacklogo.png" />
+			</div>
+
+			<div class="header-center">
+				<div class="title-main">Nagpur Improvement Trust</div>
+				<div class="sub-title">
+					(Regularization of Unauthorised Construction / Plot / Layout)
+				</div>
+			</div>
+
+		</div>
+        <div class="sub-heading">Advice Note</div>
+
+		<!-- PLOT DETAILS (TABLE WITHOUT BORDER) -->
+		<table class="no-border-table">
+            <tr>
+				<td class="label">Layout</td>
+				<td class="value">{{ layout_doc.layout_name_in_eng or "" }}</td>
+			</tr>
+             <tr>
+				<td class="label">Layout Number</td>
+				<td class="value">{{ layout_doc.layout_number or "" }}</td>
+			</tr>
+            <tr>
+                <td class="label">Layout Mouza Khasra</td>
+                <td class="value">
+                    {{ layout_doc.mouza_name or "" }} -
+                    {% for row in layout_doc.khasra %}
+                        {{ row.khasra_number or "" }}{% if not loop.last %}/{% endif %}
+                    {% endfor %}
+                </td>
+            </tr>
+			<tr>
+				<td class="label">Layout Department</td>
+				<td class="value">{{ layout_doc.layout_department or "" }}</td>
+			</tr>
+
+			<tr>
+				<td class="label">Layout Regularization Date</td>
+				<td class="value">{{ frappe.utils.formatdate(layout_doc.regularization_date or "") }}</td>
+			</tr>
+			<tr>
+				<td class="label">Plot ID</td>
+				<td class="value">{{ plot_doc.name or "" }}</td>
+			</tr>
+
+			<tr>
+				<td class="label">Plot Number</td>
+				<td class="value">{{ plot_doc.plot_number or "" }}</td>
+			</tr>
+			<tr>
+				<td class="label">Initial Deposit Amount</td>
+				<td class="value">
+					Rs.{{ frappe.utils.fmt_money(plot_doc.initial_deposit_amount or 0) }}
+				</td>
+			</tr>
+			<tr>
+				<td class="label">Plot Area(Applied)</td>
+				<td class="value">{{ advice_doc.previous_plot_area or "" }}</td>
+			</tr>
+			<tr>
+				<td class="label">Plot Area(Inv.)</td>
+				<td class="value">{{ advice_doc.plot_area_sq_mtr or "" }}</td>
+			</tr>
+			<tr>
+				<td class="label">Plot Area(Remaining)</td>
+                <td class="value">{{ advice_doc.remaining_plot_area or " " }}</td>
+			</tr>
+			<tr>
+				<td class="label">Division</td>
+				<td class="value">{{ layout_doc.division_name or "" }}</td>
+			</tr>
+			
+			<tr>
+				<td class="label">Plot Type</td>
+				<td class="value">{{ plot_doc.plot_type or "" }}</td>
+			</tr>
+			<tr>
+				<td class="label">Application Date</td>
+				<td class="value">{{ frappe.utils.formatdate(plot_doc.creation) }}</td>
+			</tr>
+
+			<tr>
+				<td class="label">Application ID</td>
+				<td class="value">{{ plot_doc.applicant_id or "" }}</td>
+			</tr>
+
+			<tr>
+				<td class="label">Owner Name</td>
+				<td class="value">{{ plot_doc.owner_details[0].owner_name if plot_doc.owner_details else "" }}</td>
+			</tr>
+			
+			<tr>
+				<td class="label">Demand ID</td>
+				<td class="value">
+					{{ demand_doc.name or "" }}
+				</td>
+			</tr>
+			<tr>
+				<td class="label">Form No.</td>
+				<td class="value">
+					{{ advice_doc.name or "" }}
+				</td>
+			</tr>
+
+			<tr>
+				<td class="label">Blocking Reason</td>
+				<td class="value">
+					{{ plot_doc.blocking_reason or "None" }}
+				</td>
+			</tr>
+			<tr>
+				<td class="label">Reservation Status</td>
+				<td class="value">
+					{{ plot_doc.reservation_status or "No"}}
+				</td>
+			</tr>
+			<tr>
+				<td class="label">Demand Dispatch Date</td>
+				<td class="value">
+					{{ plot_doc.demand_dispatch_date or "Not Dispatched" }}
+				</td>
+			</tr>
+			<tr>
+				<td class="label">Whether R.L. Generated</td>
+				<td class="value">
+					{{ plot_doc.rl_generated or "Not Generated" }}
+				</td>
+			</tr>
+			<tr>
+				<td class="label">Demand Generation</td>
+				<td class="value">Yes</td>
+			</tr>
+			<tr>
+				<td class="label">R.L. Dispatch Date</td>
+				<td class="value">
+					{{ plot_doc.rl_dispatch_date or "Not Dispatched" }}
+				</td>
+			</tr>
+		</table>
+		
+
+		<!-- SALE DEED -->
+		<div class="section-title">Advice Note Details</div>
+		<table class="custom-table">
+		    <tr>
+		        <th>Recovery Head</th>
+		        <th>Amount Actually Paid</th>
+		        <th>Area Calculated Based On Received Amount</th>
+		        <th>Area as per System</th>
+		        <th>Calculation of Amount as per System Area</th>
+		    </tr>
+		
+		    {% set ns = namespace(total=0) %}
+
+			{% for row in advice_doc.particulars %}
+			    {% set ns.total = ns.total + (row.final_amount or 0) %}
+			    <tr>
+			        <td>{{ row.particular_name or "" }}</td>
+			        <td>{{ frappe.utils.fmt_money(advice_doc.previous_paid_amount or 0) }}</td>
+			        <td>{{ advice_doc.previous_plot_area or "0.00" }}</td>
+			        <td>{{ advice_doc.plot_area_sq_mtr or "0.00" }}</td>
+			        <td>{{ frappe.utils.fmt_money(row.final_amount or 0) }}</td>
+			    </tr>
+			{% endfor %}
+			
+			<tr>
+			    <td><strong>Total</strong></td>
+			    <td></td>
+			    <td></td>
+			    <td></td>
+			    <td><strong>{{ frappe.utils.fmt_money(ns.total) }}</strong></td>
+			</tr>
+		</table>
+
+	</div>
+</body>

@@ -1,0 +1,51 @@
+{
+ "based_on": "",
+ "chart_name": "Layout Application",
+ "chart_type": "Group By",
+ "creation": "2026-01-15 12:22:44.148202",
+ "currency": "",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "document_type": "Layout Application",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Layout Application\",\"workflow_state\",\"in\",[\"Submitted\",\"Sent to Survey Agency\",\"Sent to City Survey\",\"Sent to Town Planning\",\"Sent For Valuation\",\"Forwarded to Executive Engineer\",\"Approved By EE\",\"Approved By General Manager\",\"Approved By Honorable Chairman\",\"Rejected\",\"On Hold By Honorable Chairman\"],false]]",
+ "group_by_based_on": "workflow_state",
+ "group_by_type": "Count",
+ "idx": 10,
+ "is_public": 0,
+ "is_standard": 1,
+ "last_synced_on": "2026-02-10 17:27:30.180328",
+ "modified": "2026-02-10 17:31:21.453432",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Layout Application",
+ "number_of_groups": 0,
+ "owner": "Administrator",
+ "parent_document_type": "",
+ "roles": [
+  {
+   "role": "GUN EE"
+  },
+  {
+   "role": "GUN GM"
+  },
+  {
+   "role": "GUN Chairman"
+  },
+  {
+   "role": "Gunthewari Admin"
+  },
+  {
+   "role": "GUN CEA"
+  }
+ ],
+ "show_values_over_chart": 1,
+ "source": "",
+ "time_interval": "Yearly",
+ "timeseries": 0,
+ "timespan": "Last Year",
+ "type": "Bar",
+ "use_report_chart": 0,
+ "value_based_on": "",
+ "y_axis": []
+}

@@ -1,0 +1,53 @@
+{
+ "actions": [],
+ "autoname": "R.####",
+ "creation": "2026-03-13 10:17:19.394729",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "Reason"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-13 11:53:56.958141",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Blocking Reason",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "reason",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "reason"
+}

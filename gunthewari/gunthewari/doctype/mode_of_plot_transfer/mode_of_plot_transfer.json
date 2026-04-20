@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "autoname": "field:mode_of_transfer",
+ "creation": "2026-03-06 15:47:45.784297",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "mode_of_transfer",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "mode_of_transfer",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mode of Transfer",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-06 15:50:03.084424",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Mode of Plot Transfer",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "GUN EE",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

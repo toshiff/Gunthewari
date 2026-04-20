@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2026-02-28 17:47:48.112329",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-28 17:47:48.112329",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "gun-advice-note-veri",
+ "owner": "Administrator",
+ "page_name": "gun-advice-note-veri",
+ "roles": [
+  {
+   "role": "GUN EE"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Advice Note Verification"
+}

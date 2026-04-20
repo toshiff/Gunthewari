@@ -1,0 +1,102 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"khCkzBlJ_h\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">My Dashboard</span>\",\"col\":12}},{\"id\":\"zWuMw3qyZa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Gunthewari\",\"col\":3}},{\"id\":\"3tTJxXiAma\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"File Movement\",\"col\":3}},{\"id\":\"pc8rgfAFZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"PAT\",\"col\":3}},{\"id\":\"X9E05HkP6C\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"HR\",\"col\":3}},{\"id\":\"G8-8y3me1G\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DAK\",\"col\":3}},{\"id\":\"P7TVZAFp3S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Accounts\",\"col\":3}},{\"id\":\"5Zhub7U7Ms\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Estate\",\"col\":3}},{\"id\":\"xlldS5pguv\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"CFC\",\"col\":3}}]",
+ "creation": "2026-03-30 10:50:45.011013",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "number-card",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "My Dashboard",
+ "links": [],
+ "modified": "2026-04-01 16:56:53.599580",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "My Dashboard",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "GUN Chairman"
+  },
+  {
+   "role": "GUN GM"
+  },
+  {
+   "role": "HRMS General Manager"
+  },
+  {
+   "role": "Chairman"
+  },
+  {
+   "role": "HRMS Chairman"
+  }
+ ],
+ "sequence_id": 54.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "File Movement",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Gunthewari",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "PAT",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "HR",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "DAK",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Accounts",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Estate",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "CFC",
+   "link_to": "gun-dashboard",
+   "type": "Page"
+  }
+ ],
+ "title": "My Dashboard"
+}

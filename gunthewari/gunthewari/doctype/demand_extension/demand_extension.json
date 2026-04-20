@@ -1,0 +1,260 @@
+{
+ "actions": [],
+ "autoname": "DE-.#####",
+ "creation": "2026-03-12 10:53:15.970302",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_nbnl",
+  "company",
+  "amended_from",
+  "column_break_fhjf",
+  "division",
+  "column_break_yuhb",
+  "plot_id",
+  "column_break_ifff",
+  "demand_note",
+  "column_break_iatf",
+  "plot_number",
+  "section_break_ehao",
+  "total_final_amount_1",
+  "amount_1_due_date",
+  "column_break_ajhq",
+  "total_final_amount_2",
+  "amount_2_due_date",
+  "column_break_nazd",
+  "total_final_amount_3",
+  "amount_3_due_date",
+  "column_break_jdsm",
+  "total_final_amount_4",
+  "amount_4_due_date",
+  "column_break_odma",
+  "total_final_amount_5",
+  "amount_5_due_date",
+  "column_break_uhnk",
+  "total_final_amount_6",
+  "amount_6_due_date",
+  "new_due_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_nbnl",
+   "fieldtype": "Section Break",
+   "label": "Search Filter"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Demand Extension",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company"
+  },
+  {
+   "fetch_from": "plot_id.plot_number",
+   "fieldname": "plot_number",
+   "fieldtype": "Data",
+   "label": "Plot Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_fhjf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "label": "Division",
+   "options": "Division",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Plot ID",
+   "options": "Plot",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_yuhb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.plot_id",
+   "fieldname": "demand_note",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Demand Note",
+   "options": "Plot Demand",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ifff",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.demand_note",
+   "fieldname": "section_break_ehao",
+   "fieldtype": "Section Break",
+   "label": "Amount & Date"
+  },
+  {
+   "fetch_from": "demand_note.total_final_amount_1",
+   "fieldname": "total_final_amount_1",
+   "fieldtype": "Currency",
+   "label": "1. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ajhq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "demand_note.total_final_amount_2",
+   "fieldname": "total_final_amount_2",
+   "fieldtype": "Currency",
+   "label": "2. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nazd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "demand_note.total_final_amount_3",
+   "fieldname": "total_final_amount_3",
+   "fieldtype": "Currency",
+   "label": "3. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jdsm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "demand_note.total_final_amount_4",
+   "fieldname": "total_final_amount_4",
+   "fieldtype": "Currency",
+   "label": "4. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_odma",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "demand_note.total_final_amount_5",
+   "fieldname": "total_final_amount_5",
+   "fieldtype": "Currency",
+   "label": "5. Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uhnk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "demand_note.total_final_amount_6",
+   "fieldname": "total_final_amount_6",
+   "fieldtype": "Currency",
+   "label": "6. Amount",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "demand_note.amount_1_due_date",
+   "fieldname": "amount_1_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (1st Due Date)",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "demand_note.amount_2_due_date",
+   "fieldname": "amount_2_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (2nd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "demand_note.amount_3_due_date",
+   "fieldname": "amount_3_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (3rd Due Date)",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "demand_note.amount_4_due_date",
+   "fieldname": "amount_4_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (4th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "demand_note.amount_5_due_date",
+   "fieldname": "amount_5_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (5th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "demand_note.amount_6_due_date",
+   "fieldname": "amount_6_due_date",
+   "fieldtype": "Date",
+   "label": "Amount (6th Due Date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_iatf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_due_date",
+   "fieldtype": "Date",
+   "label": "New Due Date",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-12 15:55:19.938235",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Demand Extension",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "cancel": 1,
+   "create": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

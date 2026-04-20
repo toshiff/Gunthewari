@@ -1,0 +1,13 @@
+{
+ "creation": "2026-02-05 17:34:02.888716",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart Source",
+ "idx": 0,
+ "modified": "2026-02-05 17:34:56.076012",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Plot",
+ "owner": "Administrator",
+ "source_name": "Plot",
+ "timeseries": 1
+}

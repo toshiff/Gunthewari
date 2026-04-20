@@ -1,0 +1,154 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "PART-.####",
+ "creation": "2026-01-29 17:11:23.622016",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "regularization_charges",
+  "is_primary_charge",
+  "column_break_azzx",
+  "building_charges",
+  "enabled",
+  "column_break_zuax",
+  "mutation_charges",
+  "is_advice_note",
+  "column_break_syhd",
+  "merging_charges",
+  "column_break_lzpy",
+  "separation_charges",
+  "section_break_tbzz",
+  "particular",
+  "column_break_nhyv",
+  "formula",
+  "section_break_grhx",
+  "particulars_formula"
+ ],
+ "fields": [
+  {
+   "fieldname": "particular",
+   "fieldtype": "Small Text",
+   "label": "Particular"
+  },
+  {
+   "fieldname": "column_break_nhyv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "formula",
+   "fieldtype": "Small Text",
+   "label": "Formula"
+  },
+  {
+   "fieldname": "section_break_grhx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "particulars_formula",
+   "fieldtype": "Small Text",
+   "label": "Particulars Formula"
+  },
+  {
+   "default": "0",
+   "fieldname": "regularization_charges",
+   "fieldtype": "Check",
+   "label": "Regularization Charges"
+  },
+  {
+   "fieldname": "column_break_azzx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "building_charges",
+   "fieldtype": "Check",
+   "label": "Building Charges"
+  },
+  {
+   "fieldname": "column_break_zuax",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "mutation_charges",
+   "fieldtype": "Check",
+   "label": "Mutation Charges"
+  },
+  {
+   "fieldname": "column_break_syhd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "merging_charges",
+   "fieldtype": "Check",
+   "label": "Merging Charges"
+  },
+  {
+   "fieldname": "section_break_tbzz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_primary_charge",
+   "fieldtype": "Check",
+   "label": "Is Primary Charge"
+  },
+  {
+   "fieldname": "column_break_lzpy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "separation_charges",
+   "fieldtype": "Check",
+   "label": "Separation Charges"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_advice_note",
+   "fieldtype": "Check",
+   "label": "Is Advice Note"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-28 13:05:11.414040",
+ "modified_by": "Administrator",
+ "module": "Gunthewari",
+ "name": "Particulars",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Gunthewari Admin",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "GUN CEA",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "particulars_formula"
+}
